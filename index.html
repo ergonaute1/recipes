@@ -1,0 +1,1063 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Quiet Kitchen</title>
+<meta name="description" content="Thirty low-sodium, lower-carb recipes and twenty snacks for people with stage 3 chronic kidney disease who are also losing weight. Each recipe has a photo, ingredients, step-by-step preparation and a full nutrition panel including sodium, potassium, phosphorus, purine and oxalate.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Karla:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* Layout: long-form cookbook. Every recipe printed in full; a thumbnail index and planner sit above. */
+:root{--paper:#F3F2EC;--surface:#FBFAF6;--ink:#22251F;--muted:#62665A;--accent:#2E5B45;--accent-soft:#DDE7DF;--line:#D8D6CB;--flag:#8A5A1E;--flag-soft:#F4E6D2;--display:"Newsreader",Georgia,serif;--body:"Karla",system-ui,sans-serif;color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--paper:#151714;--surface:#1D201B;--ink:#E8E7DF;--muted:#A0A496;--accent:#8FC4A5;--accent-soft:#25332A;--line:#33382F;--flag:#E0B071;--flag-soft:#33281A;color-scheme:dark}}
+:root[data-theme="dark"]{--paper:#151714;--surface:#1D201B;--ink:#E8E7DF;--muted:#A0A496;--accent:#8FC4A5;--accent-soft:#25332A;--line:#33382F;--flag:#E0B071;--flag-soft:#33281A;color-scheme:dark}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.55}
+h1,h2,h3,h4{font-family:var(--display);font-weight:500;text-wrap:balance;margin:0}
+img{max-width:100%;display:block;height:auto}button{font:inherit;color:inherit}a{color:var(--accent)}
+.wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+.meta{font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);font-weight:700}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.mast{padding:48px 0 26px;border-bottom:1px solid var(--line)}
+.kick{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);font-weight:700}
+.mast h1{font-size:clamp(38px,7vw,60px);line-height:1.04;margin-top:10px}
+.mast h1 em{color:var(--accent)}
+.lede{max-width:62ch;margin:14px 0 0;color:var(--muted);font-size:17px}
+.banner{margin:24px 0 0;background:var(--flag-soft);border-left:3px solid var(--flag);padding:15px 18px;border-radius:0 6px 6px 0;font-size:14.5px}
+.banner p{margin:0;max-width:80ch}.banner p+p{margin-top:8px}.banner strong{color:var(--flag)}
+</style>
+<header class="mast"><div class="wrap">
+  <div class="kick">Thirty recipes · Twenty snacks</div>
+  <h1>The <em>Quiet</em> Kitchen</h1>
+  <p class="lede">Low-salt, lower-carb cooking for people with stage 3 kidney disease who are also trying to lose weight. Levantine, Portuguese, Armenian, Mediterranean and everyday dishes, each printed in full: photo, ingredients, step-by-step preparation and a complete nutrition panel.</p>
+  <div class="banner">
+<p><strong>Read this first.</strong> These recipes suit adults with stage 3 chronic kidney disease who are not on dialysis and whose potassium and phosphorus are in the normal range. Kidney diets differ a lot from person to person and stage to stage. If you are at stage 4 or 5, on dialysis, or have been told to limit potassium, phosphorus or fluid, many of these dishes need changes, so talk to your nephrologist or a renal dietitian before using them.</p>
+    <p>This is not medical or dietetic advice. All nutrition figures are estimates from standard food composition values, not lab measurements. Brands vary a lot, especially anything tinned, jarred or packaged, so check labels.</p>
+</div></header>
+
+<style>
+.limits{padding:34px 0 8px}
+.limits h2{font-size:26px}
+.lgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px;margin-top:16px}
+.lbox{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.lbox h3{font-size:18px;margin-bottom:8px}
+.lbox table{width:100%;border-collapse:collapse;font-size:14px}
+.lbox th{text-align:left;font-weight:600;padding:6px 10px 6px 0;vertical-align:top;width:45%}
+.lbox td{padding:6px 0;border-top:1px solid var(--line);vertical-align:top}
+.lbox tr:first-child td,.lbox tr:first-child th{border-top:0}
+.lbox th{border-top:1px solid var(--line)}
+.lbox p{font-size:14px;margin:0 0 8px}
+.lvl{display:inline-block;font-size:11.5px;font-weight:700;padding:2px 8px;border-radius:999px;letter-spacing:.03em}
+.lvl-low{background:var(--accent-soft);color:var(--accent)}
+.lvl-moderate{background:var(--flag-soft);color:var(--flag)}
+.lvl-high{background:var(--flag);color:var(--paper)}
+</style>
+<section class="limits"><div class="wrap">
+<h2>Typical targets, and how these recipes are built</h2>
+  <div class="lgrid">
+    <div class="lbox"><h3>Common stage 3 targets</h3><table><tbody>
+      <tr><th scope="row">Sodium</th><td>Under 2,000 mg a day is a common ceiling. Use the number your own team gives you</td></tr>
+      <tr><th scope="row">Protein</th><td>Moderate, often about 0.8 g per kg of body weight. Ask your team for yours</td></tr>
+      <tr><th scope="row">Potassium</th><td>These recipes are <b>not</b> potassium-restricted. Many are high in it</td></tr>
+      <tr><th scope="row">Phosphorus</th><td>Avoid “phos” additives in processed food; ask about limits if your levels are high</td></tr>
+      <tr><th scope="row">Fluid</th><td>Usually drink well at stage 3, unless you have been told otherwise</td></tr>
+    </tbody></table></div>
+    <div class="lbox"><h3>How every recipe is built</h3><table><tbody>
+      <tr><th scope="row">Salt</th><td>Most dishes 200–400 mg sodium a serving; the one exception is marked</td></tr>
+      <tr><th scope="row">Protein</th><td>Measured portions: 2 eggs, about 100 g poultry or salmon, 200 g white fish</td></tr>
+      <tr><th scope="row">Carbs</th><td>No bread, rice, pasta or potato; cauliflower and vegetables in their place</td></tr>
+      <tr><th scope="row">Fat</th><td>Measured olive oil or butter, usually 2 tsp a serving</td></tr>
+      <tr><th scope="row">Flavour</th><td>Lemon, vinegar, herbs, spices and char doing the work of salt</td></tr>
+    </tbody></table></div>
+    <div class="lbox"><h3>Reading the nutrition panels</h3>
+      <p><b>Net carbs</b> are total carbs minus fibre, the figure low-carb plans count.</p>
+      <p><b>Purine level</b> matters if you have gout or high uric acid. <span class="lvl lvl-low">Low</span> eggs, dairy, vegetables. <span class="lvl lvl-moderate">Moderate</span> poultry, fish, lentils, tofu. Nothing in this book is <span class="lvl lvl-high">High</span>: no shellfish, organ meat or large red-meat portions.</p>
+      <p style="margin:0"><b>Oxalate level</b> matters if you are prone to kidney stones. Moderate dishes use spinach, parsley, chia or soy, and their method shows how to lower it.</p>
+    </div>
+  </div>
+</div></section>
+
+<style>
+.planner{padding:30px 0 6px}
+.planner h2{font-size:26px}
+.planner .sub{color:var(--muted);font-size:14.5px;margin:6px 0 16px;max-width:72ch}
+.slots{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px}
+.slot label{display:block;font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);font-weight:700;margin-bottom:6px}
+.slot select{width:100%;padding:10px 12px;border:1px solid var(--line);border-radius:7px;background:var(--surface);color:var(--ink);font-size:14.5px}
+.slot select:focus-visible{outline:2px solid var(--accent);outline-offset:1px}
+.totals{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-top:16px}
+.tot{background:var(--surface);border:1px solid var(--line);border-radius:9px;padding:12px 14px}
+.tot .lab{font-size:11.5px;letter-spacing:.09em;text-transform:uppercase;color:var(--muted);font-weight:700}
+.tot .val{font-family:var(--display);font-size:26px;font-variant-numeric:tabular-nums;margin-top:2px;line-height:1.1}
+.tot .goal{font-size:12.5px;color:var(--muted)}
+.bar{height:4px;border-radius:2px;background:var(--line);margin-top:8px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--accent)}
+.tot.over .val{color:var(--flag)}.tot.over .bar i{background:var(--flag)}
+</style>
+<section class="planner"><div class="wrap">
+  <h2>Plan a day</h2>
+  <p class="sub">Choose a meal for each slot and the totals update. Sodium matters most: 2,000 mg a day is a common ceiling, but use the number your own team gave you. Anything else you eat or drink counts on top.</p>
+  <div class="slots" id="slots"></div>
+  <div class="totals" id="totals"></div>
+</div></section>
+
+<style>
+.contents{padding:38px 0 10px}
+.contents h2{font-size:26px}
+.fg{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:12px}
+.flab{font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);font-weight:700;min-width:64px}
+.chip{border:1px solid var(--line);background:var(--surface);padding:6px 13px;border-radius:999px;font-size:13.5px;cursor:pointer;font-weight:500}
+.chip[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--paper)}
+.chip:focus-visible,.ix:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+#search{flex:1;min-width:200px;padding:8px 14px;border:1px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);font-size:14px}
+.count{color:var(--muted);font-size:13.5px;margin:14px 0 0}
+.index{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:14px;margin-top:14px}
+.ix{display:flex;flex-direction:column;gap:3px;text-decoration:none;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:9px;overflow:hidden;padding-bottom:10px}
+.ix:hover{border-color:var(--accent)}
+.ix img{aspect-ratio:3/2;object-fit:cover;width:100%}
+.ixm{font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);font-weight:700;padding:7px 10px 0}
+.ixt{font-family:var(--display);font-size:15.5px;line-height:1.2;padding:0 10px}
+.ixs{font-size:11.5px;color:var(--muted);padding:2px 10px 0}
+.hidden{display:none!important}
+</style>
+<section class="contents" id="contents"><div class="wrap">
+  <h2>Contents</h2>
+  <div class="fg"><span class="flab">Meal</span><span id="f-meal"><button class="chip" data-v="" aria-pressed="true">All</button><button class="chip" data-v="Breakfast" aria-pressed="false">Breakfast</button><button class="chip" data-v="Lunch" aria-pressed="false">Lunch</button><button class="chip" data-v="Dinner" aria-pressed="false">Dinner</button></span></div>
+  <div class="fg"><span class="flab">Cuisine</span><span id="f-cuisine"><button class="chip" data-v="" aria-pressed="true">All</button><button class="chip" data-v="Levantine" aria-pressed="false">Levantine</button><button class="chip" data-v="Everyday" aria-pressed="false">Everyday</button><button class="chip" data-v="Armenian" aria-pressed="false">Armenian</button><button class="chip" data-v="Portuguese" aria-pressed="false">Portuguese</button><button class="chip" data-v="Mediterranean" aria-pressed="false">Mediterranean</button></span></div>
+  <div class="fg"><span class="flab">Suits</span><span id="f-tag"><button class="chip" data-v="" aria-pressed="true">All</button><button class="chip" data-v="quick" aria-pressed="false">Quick (30 min or less)</button><button class="chip" data-v="vegetarian" aria-pressed="false">Vegetarian</button><button class="chip" data-v="batch" aria-pressed="false">Batch cook</button><button class="chip" data-v="freezes" aria-pressed="false">Freezes</button><button class="chip" data-v="make-ahead" aria-pressed="false">Make ahead</button><button class="chip" data-v="no-cook" aria-pressed="false">No cooking</button><button class="chip" data-v="one-pan" aria-pressed="false">One pan</button><button class="chip" data-v="packable" aria-pressed="false">Packable</button><button class="chip" data-v="hydrating" aria-pressed="false">Fluid-rich</button><button class="chip" data-v="berries" aria-pressed="false">Berries</button></span></div>
+  <div class="fg"><input id="search" type="search" placeholder="Search by name or ingredient" aria-label="Search recipes"></div>
+  <p class="count" id="count">30 recipes</p>
+  <div class="index" id="index"><a class="ix" href="#b01" data-id="b01"><img src="img/b01.jpg" alt="" loading="lazy" width="512" height="342"><span class="ixm">Breakfast</span><span class="ixt">Shakshuka with Peppers and Cumin</span><span class="ixs">440 mg sodium · 15 g protein</span></a><a class="ix" href="#b02" data-id="b02"><img src="img/b02.jpg" alt="" loading="lazy" width="512" height="342"><span class="ixm">Breakfast</span><span class="ixt">Za'atar Labneh Bowl</span><span class="ixs">190 mg sodium · 8 g protein</span></a><a class="ix" href="#b03" data-id="b03"><img src="img/b03.jpg" alt="" loading="lazy" width="512" height="342"><span class="ixm">Breakfast</span><span class="ixt">Spinach and Mushroom Omelette</span><span class="ixs">310 mg sodium · 17 g protein</span></a><a class="ix" href="#b04" data-id="b04"><img src="img/b04.jpg" alt="" loading="lazy" width="512" height="342"><span class="ixm">Breakfast</span><span class="ixt">Armenian Herb Omelette</span><span class="ixs">300 mg sodium · 16 g protein</span></a><a class="ix" href="#b05" data-id="b05"><img src="img/b05.jpg" alt="" loading="lazy" width="512" height="342"><span class="ixm">Breakfast</span><span class="ixt">Queijo Fresco with Tomato and Oregano</span><span class="ixs">160 mg sodium · 12 g protein</span></a><a class="ix" href="#b06" data-id="b06"><img src="img/b06.jpg" alt="" loading="lazy" width="512" height="342"><span class="ixm">Breakfast</span><span class="ixt">Menemen</span><span class="ixs">330 mg sodium · 15 g protein</span></a><a class="ix" href="#b07" data-id="b07"><img src="img/b07.jpg" alt="" loading="lazy" width="512" height="342"><span class="ixm">Breakfast</span><span class="ixt">Cauliflower Hash with Fried Eggs</span><span class="ixs">330 mg sodium · 17 g protein</span></a><a class="ix" href="#b08" data-id="b08"><img src="img/b08.jpg" alt="" loading="lazy" width="512" height="342"><span class="ixm">Breakfast</span><span class="ixt">Labneh and Berry Bowl with Chia</span><span class="ixs">90 mg sodium · 9 g protein</span></a><a class="ix" href="#b09" data-id="b09"><img src="img/b09.jpg" alt="" loading="lazy" width="512" height="342"><span class="ixm">Breakfast</span><span class="ixt">Baked Eggs in Zucchini Boats</span><span class="ixs">300 mg sodium · 16 g protein</span></a><a class="ix" href="#b10" data-id="b10"><img src="img/b10.jpg" alt="" loading="lazy" width="512" height="342"><span class="ixm">Breakfast</span><span class="ixt">Smoked Salmon and Cucumber Plate</span><span class="ixs">790 mg sodium · 17 g protein</span></a><a class="ix" href="#l01" data-id="l01"><img src="img/l01.jpg" alt="" loading="lazy" width="512" height="342"><span class="ixm">Lunch</span><span class="ixt">Chicken Shish Taouk Salad Bowl</span><span class="ixs">310 mg sodium · 30 g protein</span></a><a class="ix" href="#l02" data-id="l02"><img src="img/l02.jpg" alt="" loading="lazy" width="512" height="342"><span class="ixm">Lunch</span><span class="ixt">Tuna Salad in Cabbage Cups</span><span class="ixs">390 mg sodium · 27 g protein</span></a><a class="ix" href="#l03" data-id="l03"><img src="img/l03.jpg" alt="" loading="lazy" width="512" height="342"><span class="ixm">Lunch</span><span class="ixt">Armenian Lentil and Herb Soup</span><span class="ixs">330 mg sodium · 16 g protein</span></a><a class="ix" href="#l04" data-id="l04"><img src="img/l04.jpg" alt="" loading="lazy" width="512" height="342"><span class="ixm">Lunch</span><span class="ixt">Green Caldo with Chicken</span><span class="ixs">350 mg sodium · 24 g protein</span></a><a class="ix" href="#l05" data-id="l05"><img src="img/l05.jpg" alt="" loading="lazy" width="512" height="342"><span class="ixm">Lunch</span><span class="ixt">Fattoush with Grilled Chicken</span><span class="ixs">290 mg sodium · 30 g protein</span></a><a class="ix" href="#l06" data-id="l06"><img src="img/l06.jpg" alt="" loading="lazy" width="512" height="342"><span class="ixm">Lunch</span><span class="ixt">Egg Salad Lettuce Wraps with Dill</span><span class="ixs">330 mg sodium · 14 g protein</span></a><a class="ix" href="#l07" data-id="l07"><img src="img/l07.jpg" alt="" loading="lazy" width="512" height="342"><span class="ixm">Lunch</span><span class="ixt">Turkey-Stuffed Peppers with Cauliflower Rice</span><span class="ixs">310 mg sodium · 28 g protein</span></a><a class="ix" href="#l08" data-id="l08"><img src="img/l08.jpg" alt="" loading="lazy" width="512" height="342"><span class="ixm">Lunch</span><span class="ixt">Grilled Zucchini with Queijo Fresco</span><span class="ixs">180 mg sodium · 15 g protein</span></a><a class="ix" href="#l09" data-id="l09"><img src="img/l09.jpg" alt="" loading="lazy" width="512" height="342"><span class="ixm">Lunch</span><span class="ixt">Shirataki Chicken Alfredo with Broccoli</span><span class="ixs">400 mg sodium · 32 g protein</span></a><a class="ix" href="#l10" data-id="l10"><img src="img/l10.jpg" alt="" loading="lazy" width="512" height="342"><span class="ixm">Lunch</span><span class="ixt">Cauliflower Tabbouleh with Chicken</span><span class="ixs">300 mg sodium · 31 g protein</span></a><a class="ix" href="#d01" data-id="d01"><img src="img/d01.jpg" alt="" loading="lazy" width="512" height="342"><span class="ixm">Dinner</span><span class="ixt">Baked Salmon with Lemon, Dill and Asparagus</span><span class="ixs">240 mg sodium · 27 g protein</span></a><a class="ix" href="#d02" data-id="d02"><img src="img/d02.jpg" alt="" loading="lazy" width="512" height="342"><span class="ixm">Dinner</span><span class="ixt">Portuguese Grilled White Fish with Peppers</span><span class="ixs">270 mg sodium · 34 g protein</span></a><a class="ix" href="#d03" data-id="d03"><img src="img/d03.jpg" alt="" loading="lazy" width="512" height="342"><span class="ixm">Dinner</span><span class="ixt">Chicken Kebab with Toum and Grilled Vegetables</span><span class="ixs">330 mg sodium · 31 g protein</span></a><a class="ix" href="#d04" data-id="d04"><img src="img/d04.jpg" alt="" loading="lazy" width="512" height="342"><span class="ixm">Dinner</span><span class="ixt">Armenian Turkey Patties with Cucumber Yogurt</span><span class="ixs">310 mg sodium · 29 g protein</span></a><a class="ix" href="#d05" data-id="d05"><img src="img/d05.jpg" alt="" loading="lazy" width="512" height="342"><span class="ixm">Dinner</span><span class="ixt">Ginger Tofu and Vegetable Stir-Fry</span><span class="ixs">310 mg sodium · 20 g protein</span></a><a class="ix" href="#d06" data-id="d06"><img src="img/d06.jpg" alt="" loading="lazy" width="512" height="342"><span class="ixm">Dinner</span><span class="ixt">Baked Cod with Tomato, Olives and Oregano</span><span class="ixs">380 mg sodium · 35 g protein</span></a><a class="ix" href="#d07" data-id="d07"><img src="img/d07.jpg" alt="" loading="lazy" width="512" height="342"><span class="ixm">Dinner</span><span class="ixt">Cauliflower Pilaf with Chicken and Herbs</span><span class="ixs">310 mg sodium · 27 g protein</span></a><a class="ix" href="#d08" data-id="d08"><img src="img/d08.jpg" alt="" loading="lazy" width="512" height="342"><span class="ixm">Dinner</span><span class="ixt">Stuffed Zucchini, Dolma-Style</span><span class="ixs">320 mg sodium · 28 g protein</span></a><a class="ix" href="#d09" data-id="d09"><img src="img/d09.jpg" alt="" loading="lazy" width="512" height="342"><span class="ixm">Dinner</span><span class="ixt">Mushroom and Thyme Chicken with Cauliflower Mash</span><span class="ixs">330 mg sodium · 31 g protein</span></a><a class="ix" href="#d10" data-id="d10"><img src="img/d10.jpg" alt="" loading="lazy" width="512" height="342"><span class="ixm">Dinner</span><span class="ixt">Baked Eggplant with Tomato and Turkey</span><span class="ixs">390 mg sodium · 28 g protein</span></a></div>
+</div></section>
+
+<style>
+.mealsec{padding:20px 0}
+.mh{font-size:clamp(30px,5vw,42px);padding:28px 0 6px;border-bottom:2px solid var(--accent);margin-bottom:8px}
+.rec{padding:34px 0;border-bottom:1px solid var(--line);scroll-margin-top:12px}
+.rtop{display:grid;grid-template-columns:minmax(0,420px) minmax(0,1fr);gap:26px;align-items:start}
+.rimg{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:10px}
+.rhead h3{font-size:clamp(26px,3.6vw,34px);line-height:1.12;margin-top:6px}
+.blurb{color:var(--muted);margin:10px 0 0;font-size:16px;max-width:60ch}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.tag{font-size:11.5px;padding:3px 9px;border-radius:999px;background:var(--accent-soft);color:var(--accent);font-weight:600}
+.uses{margin-top:14px;font-size:14px;background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:10px 13px}
+.rbody{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.45fr);gap:30px;margin-top:24px}
+h4{font-family:var(--body);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);font-weight:700;margin-bottom:8px}
+.ing{list-style:none;margin:0;padding:0}
+.ing li{padding:6px 0;border-bottom:1px solid var(--line);font-size:14.5px}
+.steps{margin:0;padding-left:22px}
+.steps li{margin-bottom:12px;font-size:15.5px;padding-left:4px}
+.steps li::marker{font-weight:700;color:var(--accent)}
+.nt{width:100%;border-collapse:collapse;margin-top:20px;font-size:13.5px;background:var(--surface);border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.nt caption{text-align:left;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);font-weight:700;padding-bottom:8px}
+.nt th{text-align:left;font-weight:600;padding:6px 12px;border-top:1px solid var(--line)}
+.nt td{text-align:right;padding:6px 12px;border-top:1px solid var(--line);font-variant-numeric:tabular-nums}
+.nt td small{display:block;color:var(--muted);font-size:11.5px}
+.nt tr:first-child th,.nt tr:first-child td{border-top:0}
+.nt tr.na{background:var(--flag-soft)}
+.note{border:1px solid var(--line);border-radius:9px;padding:12px 15px;background:var(--surface);margin-top:14px}
+.note.k{border-left:3px solid var(--flag)}
+.note h5{margin:0 0 4px;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);font-family:var(--body)}
+.note.k h5{color:var(--flag)}
+.note p{margin:0;font-size:14.5px}
+.back{display:inline-block;margin-top:18px;font-size:13.5px;font-weight:600}
+@media(max-width:760px){.rtop,.rbody{grid-template-columns:1fr;gap:18px}}
+</style>
+<section class="mealsec" data-sec="Breakfast"><div class="wrap"><h2 class="mh">Breakfast</h2><article class="rec" id="b01" data-meal="Breakfast" data-cuisine="Levantine" data-tags="vegetarian one-pan" data-text="shakshuka with peppers and cumin 2 large eggs 1 large tomato, chopped 1 red bell pepper, sliced 1/4 onion, sliced 2 cloves garlic, sliced 2 tsp olive oil 1/2 tsp ground cumin 1/4 tsp sweet paprika pinch chili flakes 1/8 tsp salt 2 tbsp chopped parsley black pepper">
+  <div class="rtop">
+    <img class="rimg" src="img/b01.jpg" alt="Shakshuka with Peppers and Cumin" loading="lazy" width="512" height="342">
+    <div class="rhead">
+      <div class="meta">Breakfast · Levantine · 25 min · serves 1</div>
+      <h3>Shakshuka with Peppers and Cumin</h3>
+      <p class="blurb">The classic one-pan baked eggs, built on one large tomato and a lot of sweet pepper.</p>
+      <div class="tags"><span class="tag">Vegetarian</span><span class="tag">One pan</span></div>
+      <div class="uses"><b>Portions in one serving:</b> 2 eggs · 2 tsp fat · 1 tomato · 1/4 onion</div>
+    </div>
+  </div>
+  <div class="rbody">
+    <div class="ingcol"><h4>Ingredients</h4><ul class="ing"><li>2 large eggs</li><li>1 large tomato, chopped</li><li>1 red bell pepper, sliced</li><li>1/4 onion, sliced</li><li>2 cloves garlic, sliced</li><li>2 tsp olive oil</li><li>1/2 tsp ground cumin</li><li>1/4 tsp sweet paprika</li><li>pinch chili flakes</li><li>1/8 tsp salt</li><li>2 tbsp chopped parsley</li><li>black pepper</li></ul><table class="nt"><caption>Per serving (estimated)</caption><tbody><tr><th scope="row">Calories</th><td>320 kcal</td></tr><tr><th scope="row">Protein</th><td>15 g</td></tr><tr><th scope="row">Total carbs</th><td>22 g</td></tr><tr><th scope="row">Fibre</th><td>5 g</td></tr><tr><th scope="row">Net carbs</th><td>17 g</td></tr><tr><th scope="row">Fat</th><td>19 g</td></tr><tr><th scope="row">Saturated fat</th><td>4.5 g</td></tr><tr class="na"><th scope="row">Sodium</th><td>440 mg<small>22% of daily limit</small></td></tr><tr><th scope="row">Potassium</th><td>820 mg</td></tr><tr><th scope="row">Phosphorus</th><td>250 mg</td></tr>
+    <tr><th scope="row">Purine level</th><td><span class="lvl lvl-low">Low</span></td></tr><tr><th scope="row">Oxalate level</th><td><span class="lvl lvl-low">Low</span></td></tr>
+  </tbody></table></div>
+    <div class="stepcol"><h4>Preparation</h4><ol class="steps"><li>Warm the olive oil in a small skillet over medium heat. Add the onion and pepper and cook 6–8 minutes until soft and just starting to colour.</li><li>Add the garlic, cumin, paprika and chili flakes. Stir for 30 seconds until fragrant.</li><li>Add the tomato and the salt. Simmer 8–10 minutes, pressing the tomato down, until it collapses into a thick sauce. Add a splash of water if it catches.</li><li>Make two wells with the back of a spoon and crack an egg into each. Cover and cook 5–7 minutes, until the whites are set and the yolks still soft.</li><li>Scatter with parsley and black pepper. Eat straight from the pan.</li></ol>
+      
+      <div class="note k"><h5>Kidney notes</h5><p>No added salt beyond 1/8 tsp. Good potassium from the peppers and tomato, which suits a reading at the low end of normal. Cumin and paprika carry the flavour so the salt can stay down.</p></div>
+    </div>
+  </div>
+  <a class="back" href="#contents">Back to contents</a>
+</article><article class="rec" id="b02" data-meal="Breakfast" data-cuisine="Levantine" data-tags="vegetarian no-cook quick" data-text="za'atar labneh bowl 4 tbsp labneh or thick 3% turkish yogurt 1 tsp za'atar 2 tsp olive oil 1/2 cucumber, sliced into coins 6 cherry tomatoes, halved 2 tbsp chopped mint and parsley squeeze of lemon black pepper">
+  <div class="rtop">
+    <img class="rimg" src="img/b02.jpg" alt="Za'atar Labneh Bowl" loading="lazy" width="512" height="342">
+    <div class="rhead">
+      <div class="meta">Breakfast · Levantine · 5 min · serves 1</div>
+      <h3>Za'atar Labneh Bowl</h3>
+      <p class="blurb">No cooking at all. Useful on a morning when appetite is low or nausea makes cooking hard.</p>
+      <div class="tags"><span class="tag">Vegetarian</span><span class="tag">No cooking</span><span class="tag">Quick (30 min or less)</span></div>
+      <div class="uses"><b>Portions in one serving:</b> 4 tbsp yogurt/labneh · 2 tsp fat</div>
+    </div>
+  </div>
+  <div class="rbody">
+    <div class="ingcol"><h4>Ingredients</h4><ul class="ing"><li>4 tbsp labneh or thick 3% Turkish yogurt</li><li>1 tsp za'atar</li><li>2 tsp olive oil</li><li>1/2 cucumber, sliced into coins</li><li>6 cherry tomatoes, halved</li><li>2 tbsp chopped mint and parsley</li><li>squeeze of lemon</li><li>black pepper</li></ul><table class="nt"><caption>Per serving (estimated)</caption><tbody><tr><th scope="row">Calories</th><td>240 kcal</td></tr><tr><th scope="row">Protein</th><td>8 g</td></tr><tr><th scope="row">Total carbs</th><td>13 g</td></tr><tr><th scope="row">Fibre</th><td>2 g</td></tr><tr><th scope="row">Net carbs</th><td>11 g</td></tr><tr><th scope="row">Fat</th><td>15 g</td></tr><tr><th scope="row">Saturated fat</th><td>5.3 g</td></tr><tr class="na"><th scope="row">Sodium</th><td>190 mg<small>10% of daily limit</small></td></tr><tr><th scope="row">Potassium</th><td>540 mg</td></tr><tr><th scope="row">Phosphorus</th><td>180 mg</td></tr>
+    <tr><th scope="row">Purine level</th><td><span class="lvl lvl-low">Low</span></td></tr><tr><th scope="row">Oxalate level</th><td><span class="lvl lvl-low">Low</span></td></tr>
+  </tbody></table></div>
+    <div class="stepcol"><h4>Preparation</h4><ol class="steps"><li>Spread the labneh across a shallow bowl, pushing a hollow into the centre with the back of a spoon.</li><li>Pour the olive oil into the hollow and scatter the za'atar over the top.</li><li>Arrange the cucumber and tomato around the edge. Shower with the herbs.</li><li>Squeeze lemon over the vegetables, grind black pepper over everything, and eat with a spoon.</li></ol>
+      
+      <div class="note k"><h5>Kidney notes</h5><p>Very low sodium — check the za'atar label, as some blends are heavily salted and a few contain added salt as the first ingredient. Buy one where sumac and thyme lead the list.</p></div>
+    </div>
+  </div>
+  <a class="back" href="#contents">Back to contents</a>
+</article><article class="rec" id="b03" data-meal="Breakfast" data-cuisine="Everyday" data-tags="vegetarian quick" data-text="spinach and mushroom omelette 2 large eggs 2 large handfuls spinach 6 chestnut mushrooms, sliced 1/4 onion, finely chopped 2 tsp olive oil 1 tbsp chopped parsley pinch of salt black pepper lemon wedge, to serve">
+  <div class="rtop">
+    <img class="rimg" src="img/b03.jpg" alt="Spinach and Mushroom Omelette" loading="lazy" width="512" height="342">
+    <div class="rhead">
+      <div class="meta">Breakfast · Everyday · 15 min · serves 1</div>
+      <h3>Spinach and Mushroom Omelette</h3>
+      <p class="blurb">The workhorse breakfast. Blanching the spinach first is a small step that matters here.</p>
+      <div class="tags"><span class="tag">Vegetarian</span><span class="tag">Quick (30 min or less)</span></div>
+      <div class="uses"><b>Portions in one serving:</b> 2 eggs · 2 tsp fat · 1/4 onion</div>
+    </div>
+  </div>
+  <div class="rbody">
+    <div class="ingcol"><h4>Ingredients</h4><ul class="ing"><li>2 large eggs</li><li>2 large handfuls spinach</li><li>6 chestnut mushrooms, sliced</li><li>1/4 onion, finely chopped</li><li>2 tsp olive oil</li><li>1 tbsp chopped parsley</li><li>pinch of salt</li><li>black pepper</li><li>lemon wedge, to serve</li></ul><table class="nt"><caption>Per serving (estimated)</caption><tbody><tr><th scope="row">Calories</th><td>310 kcal</td></tr><tr><th scope="row">Protein</th><td>17 g</td></tr><tr><th scope="row">Total carbs</th><td>9 g</td></tr><tr><th scope="row">Fibre</th><td>3 g</td></tr><tr><th scope="row">Net carbs</th><td>6 g</td></tr><tr><th scope="row">Fat</th><td>19 g</td></tr><tr><th scope="row">Saturated fat</th><td>4.5 g</td></tr><tr class="na"><th scope="row">Sodium</th><td>310 mg<small>16% of daily limit</small></td></tr><tr><th scope="row">Potassium</th><td>760 mg</td></tr><tr><th scope="row">Phosphorus</th><td>280 mg</td></tr>
+    <tr><th scope="row">Purine level</th><td><span class="lvl lvl-low">Low</span></td></tr><tr><th scope="row">Oxalate level</th><td><span class="lvl lvl-moderate">Moderate</span></td></tr>
+  </tbody></table></div>
+    <div class="stepcol"><h4>Preparation</h4><ol class="steps"><li>Drop the spinach into a pan of boiling water for 60 seconds, then drain well and squeeze dry. This removes a good share of the oxalate and takes nothing away from the taste.</li><li>Warm 1 tsp of the oil in a non-stick pan. Cook the mushrooms and onion over medium-high heat for 6 minutes, until browned and the liquid has gone. Stir in the spinach and tip onto a plate.</li><li>Beat the eggs with the pinch of salt and plenty of black pepper.</li><li>Wipe the pan, add the remaining oil over medium-low heat, and pour in the eggs. Draw the setting edges to the centre, tilting the pan, until mostly set but still glossy on top.</li><li>Spoon the vegetables over one half, fold the omelette over, and slide onto the plate. Parsley over the top, lemon squeezed at the table.</li></ol>
+      
+      <div class="note k"><h5>Kidney notes</h5><p>Blanching and draining the spinach lowers both oxalate and potassium. Worth doing if you are prone to kidney stones or have been told to watch potassium.</p></div>
+    </div>
+  </div>
+  <a class="back" href="#contents">Back to contents</a>
+</article><article class="rec" id="b04" data-meal="Breakfast" data-cuisine="Armenian" data-tags="vegetarian" data-text="armenian herb omelette 2 large eggs 1 cup packed flat-leaf parsley, chopped 1/2 cup packed dill, chopped 3 spring onions, thinly sliced 2 tsp olive oil 1/4 tsp ground turmeric pinch of salt black pepper 2 tbsp 3% yogurt, to serve">
+  <div class="rtop">
+    <img class="rimg" src="img/b04.jpg" alt="Armenian Herb Omelette" loading="lazy" width="512" height="342">
+    <div class="rhead">
+      <div class="meta">Breakfast · Armenian · 15 min · serves 1</div>
+      <h3>Armenian Herb Omelette</h3>
+      <p class="blurb">Closer to a herb dish bound with egg than an omelette. Use far more herb than feels sensible.</p>
+      <div class="tags"><span class="tag">Vegetarian</span></div>
+      <div class="uses"><b>Portions in one serving:</b> 2 eggs · 2 tsp fat · 2 tbsp yogurt</div>
+    </div>
+  </div>
+  <div class="rbody">
+    <div class="ingcol"><h4>Ingredients</h4><ul class="ing"><li>2 large eggs</li><li>1 cup packed flat-leaf parsley, chopped</li><li>1/2 cup packed dill, chopped</li><li>3 spring onions, thinly sliced</li><li>2 tsp olive oil</li><li>1/4 tsp ground turmeric</li><li>pinch of salt</li><li>black pepper</li><li>2 tbsp 3% yogurt, to serve</li></ul><table class="nt"><caption>Per serving (estimated)</caption><tbody><tr><th scope="row">Calories</th><td>290 kcal</td></tr><tr><th scope="row">Protein</th><td>16 g</td></tr><tr><th scope="row">Total carbs</th><td>10 g</td></tr><tr><th scope="row">Fibre</th><td>3.5 g</td></tr><tr><th scope="row">Net carbs</th><td>6.5 g</td></tr><tr><th scope="row">Fat</th><td>20 g</td></tr><tr><th scope="row">Saturated fat</th><td>5.1 g</td></tr><tr class="na"><th scope="row">Sodium</th><td>300 mg<small>15% of daily limit</small></td></tr><tr><th scope="row">Potassium</th><td>700 mg</td></tr><tr><th scope="row">Phosphorus</th><td>270 mg</td></tr>
+    <tr><th scope="row">Purine level</th><td><span class="lvl lvl-low">Low</span></td></tr><tr><th scope="row">Oxalate level</th><td><span class="lvl lvl-moderate">Moderate</span></td></tr>
+  </tbody></table></div>
+    <div class="stepcol"><h4>Preparation</h4><ol class="steps"><li>Beat the eggs with the turmeric, salt and black pepper.</li><li>Stir in the parsley, dill and spring onions. The mixture should look like herbs barely held together, not like beaten egg with flecks in it.</li><li>Warm the oil in a small non-stick pan over medium-low heat. Pour in the mixture and flatten it gently with a spatula.</li><li>Cook 5–6 minutes until set underneath, then slide onto a plate, invert back into the pan, and cook 2–3 minutes more.</li><li>Cut into wedges and serve with the yogurt alongside.</li></ol>
+      
+      <div class="note k"><h5>Kidney notes</h5><p>Herbs in this quantity do the work that salt would otherwise do. One of the lowest-sodium hot breakfasts in the book.</p></div>
+    </div>
+  </div>
+  <a class="back" href="#contents">Back to contents</a>
+</article><article class="rec" id="b05" data-meal="Breakfast" data-cuisine="Portuguese" data-tags="vegetarian no-cook quick" data-text="queijo fresco with tomato and oregano 60 g queijo fresco or requeijão (about 2 fingerbreadths) 1 large tomato, sliced thick 2 tsp olive oil 1/2 tsp dried oregano 1/2 cucumber, sliced a few olives (optional, rinsed) black pepper 1 slice carbonaut bread, toasted (optional)">
+  <div class="rtop">
+    <img class="rimg" src="img/b05.jpg" alt="Queijo Fresco with Tomato and Oregano" loading="lazy" width="512" height="342">
+    <div class="rhead">
+      <div class="meta">Breakfast · Portuguese · 5 min · serves 1</div>
+      <h3>Queijo Fresco with Tomato and Oregano</h3>
+      <p class="blurb">Fresh Portuguese cheese is one of the lowest-sodium cheeses available, which makes this an unusually easy plate.</p>
+      <div class="tags"><span class="tag">Vegetarian</span><span class="tag">No cooking</span><span class="tag">Quick (30 min or less)</span></div>
+      <div class="uses"><b>Portions in one serving:</b> 60 g fresh cheese · 2 tsp fat · 1 tomato</div>
+    </div>
+  </div>
+  <div class="rbody">
+    <div class="ingcol"><h4>Ingredients</h4><ul class="ing"><li>60 g queijo fresco or requeijão (about 2 fingerbreadths)</li><li>1 large tomato, sliced thick</li><li>2 tsp olive oil</li><li>1/2 tsp dried oregano</li><li>1/2 cucumber, sliced</li><li>a few olives (optional, rinsed)</li><li>black pepper</li><li>1 slice Carbonaut bread, toasted (optional)</li></ul><table class="nt"><caption>Per serving (estimated)</caption><tbody><tr><th scope="row">Calories</th><td>270 kcal</td></tr><tr><th scope="row">Protein</th><td>12 g</td></tr><tr><th scope="row">Total carbs</th><td>15 g</td></tr><tr><th scope="row">Fibre</th><td>3 g</td></tr><tr><th scope="row">Net carbs</th><td>12 g</td></tr><tr><th scope="row">Fat</th><td>17 g</td></tr><tr><th scope="row">Saturated fat</th><td>6.3 g</td></tr><tr class="na"><th scope="row">Sodium</th><td>160 mg<small>8% of daily limit</small></td></tr><tr><th scope="row">Potassium</th><td>580 mg</td></tr><tr><th scope="row">Phosphorus</th><td>220 mg</td></tr>
+    <tr><th scope="row">Purine level</th><td><span class="lvl lvl-low">Low</span></td></tr><tr><th scope="row">Oxalate level</th><td><span class="lvl lvl-low">Low</span></td></tr>
+  </tbody></table></div>
+    <div class="stepcol"><h4>Preparation</h4><ol class="steps"><li>Lay the tomato slices across a plate and season with black pepper.</li><li>Break the queijo fresco into rough pieces over the tomato — it should crumble rather than slice cleanly.</li><li>Add the cucumber alongside.</li><li>Pour the olive oil over everything and crush the oregano between your fingers as you scatter it, which wakes it up.</li><li>If you want bread, toast one slice of Carbonaut and eat it alongside rather than building it into a sandwich.</li></ol>
+      
+      <div class="note k"><h5>Kidney notes</h5><p>Around 100 mg sodium per 100 g, roughly a tenth of a cured cheese. Check the label and confirm the figure is sodium rather than salt. Olives are salty — rinse them, and treat a few as the limit.</p></div>
+    </div>
+  </div>
+  <a class="back" href="#contents">Back to contents</a>
+</article><article class="rec" id="b06" data-meal="Breakfast" data-cuisine="Levantine" data-tags="vegetarian one-pan" data-text="menemen 2 large eggs 2 long green peppers (or 1 green bell pepper), chopped 1 large tomato, grated or finely chopped 2 tsp olive oil 1/4 tsp aleppo pepper or sweet paprika pinch of salt black pepper 1 tbsp chopped parsley">
+  <div class="rtop">
+    <img class="rimg" src="img/b06.jpg" alt="Menemen" loading="lazy" width="512" height="342">
+    <div class="rhead">
+      <div class="meta">Breakfast · Levantine · 20 min · serves 1</div>
+      <h3>Menemen</h3>
+      <p class="blurb">Softer and looser than shakshuka — the eggs are stirred through rather than set whole.</p>
+      <div class="tags"><span class="tag">Vegetarian</span><span class="tag">One pan</span></div>
+      <div class="uses"><b>Portions in one serving:</b> 2 eggs · 2 tsp fat · 1 tomato</div>
+    </div>
+  </div>
+  <div class="rbody">
+    <div class="ingcol"><h4>Ingredients</h4><ul class="ing"><li>2 large eggs</li><li>2 long green peppers (or 1 green bell pepper), chopped</li><li>1 large tomato, grated or finely chopped</li><li>2 tsp olive oil</li><li>1/4 tsp Aleppo pepper or sweet paprika</li><li>pinch of salt</li><li>black pepper</li><li>1 tbsp chopped parsley</li></ul><table class="nt"><caption>Per serving (estimated)</caption><tbody><tr><th scope="row">Calories</th><td>300 kcal</td></tr><tr><th scope="row">Protein</th><td>15 g</td></tr><tr><th scope="row">Total carbs</th><td>14 g</td></tr><tr><th scope="row">Fibre</th><td>4 g</td></tr><tr><th scope="row">Net carbs</th><td>10 g</td></tr><tr><th scope="row">Fat</th><td>19 g</td></tr><tr><th scope="row">Saturated fat</th><td>4.5 g</td></tr><tr class="na"><th scope="row">Sodium</th><td>330 mg<small>17% of daily limit</small></td></tr><tr><th scope="row">Potassium</th><td>790 mg</td></tr><tr><th scope="row">Phosphorus</th><td>250 mg</td></tr>
+    <tr><th scope="row">Purine level</th><td><span class="lvl lvl-low">Low</span></td></tr><tr><th scope="row">Oxalate level</th><td><span class="lvl lvl-low">Low</span></td></tr>
+  </tbody></table></div>
+    <div class="stepcol"><h4>Preparation</h4><ol class="steps"><li>Warm the oil in a small pan over medium heat. Cook the peppers for 7–8 minutes until soft and slightly blistered at the edges.</li><li>Add the tomato, Aleppo pepper and salt. Simmer 6–8 minutes until thick and no longer watery.</li><li>Beat the eggs lightly and pour them in. Stir slowly and continuously with a spatula, keeping the heat low.</li><li>Pull the pan off the heat while the eggs still look slightly underdone — they finish in the residual heat and turn rubbery if you wait.</li><li>Black pepper and parsley over the top.</li></ol>
+      
+      <div class="note k"><h5>Kidney notes</h5><p>Peppers and tomato carry a lot of potassium. That is fine for most people at stage 3, but if you have been told to limit potassium, use one pepper and half the tomato. Keep the salt to a pinch; the Aleppo pepper does more for the flavour than extra salt would.</p></div>
+    </div>
+  </div>
+  <a class="back" href="#contents">Back to contents</a>
+</article><article class="rec" id="b07" data-meal="Breakfast" data-cuisine="Everyday" data-tags="vegetarian one-pan" data-text="cauliflower hash with fried eggs 2 large eggs 2 cups cauliflower, chopped into small rubble 1/4 onion, chopped 1 red pepper, diced 2 tsp olive oil 1/2 tsp smoked paprika 1/4 tsp garlic powder pinch of salt black pepper 2 tbsp chopped chives or parsley">
+  <div class="rtop">
+    <img class="rimg" src="img/b07.jpg" alt="Cauliflower Hash with Fried Eggs" loading="lazy" width="512" height="342">
+    <div class="rhead">
+      <div class="meta">Breakfast · Everyday · 25 min · serves 1</div>
+      <h3>Cauliflower Hash with Fried Eggs</h3>
+      <p class="blurb">What a potato hash wants to be. The trick is leaving the cauliflower alone long enough to brown.</p>
+      <div class="tags"><span class="tag">Vegetarian</span><span class="tag">One pan</span></div>
+      <div class="uses"><b>Portions in one serving:</b> 2 eggs · 2 tsp fat · 1/4 onion</div>
+    </div>
+  </div>
+  <div class="rbody">
+    <div class="ingcol"><h4>Ingredients</h4><ul class="ing"><li>2 large eggs</li><li>2 cups cauliflower, chopped into small rubble</li><li>1/4 onion, chopped</li><li>1 red pepper, diced</li><li>2 tsp olive oil</li><li>1/2 tsp smoked paprika</li><li>1/4 tsp garlic powder</li><li>pinch of salt</li><li>black pepper</li><li>2 tbsp chopped chives or parsley</li></ul><table class="nt"><caption>Per serving (estimated)</caption><tbody><tr><th scope="row">Calories</th><td>330 kcal</td></tr><tr><th scope="row">Protein</th><td>17 g</td></tr><tr><th scope="row">Total carbs</th><td>19 g</td></tr><tr><th scope="row">Fibre</th><td>7 g</td></tr><tr><th scope="row">Net carbs</th><td>12 g</td></tr><tr><th scope="row">Fat</th><td>19 g</td></tr><tr><th scope="row">Saturated fat</th><td>4.5 g</td></tr><tr class="na"><th scope="row">Sodium</th><td>330 mg<small>17% of daily limit</small></td></tr><tr><th scope="row">Potassium</th><td>880 mg</td></tr><tr><th scope="row">Phosphorus</th><td>290 mg</td></tr>
+    <tr><th scope="row">Purine level</th><td><span class="lvl lvl-low">Low</span></td></tr><tr><th scope="row">Oxalate level</th><td><span class="lvl lvl-low">Low</span></td></tr>
+  </tbody></table></div>
+    <div class="stepcol"><h4>Preparation</h4><ol class="steps"><li>Heat 1 tsp of the oil in a wide skillet over medium-high. Add the cauliflower in one layer and leave it alone for 4 minutes — stirring too early is why hash goes soggy.</li><li>Stir once, add the onion and pepper, and cook another 6–8 minutes until browned in patches.</li><li>Add the paprika, garlic powder, salt and black pepper. Toss and push to one side of the pan.</li><li>Add the remaining oil to the clear side and fry the eggs until the whites are set.</li><li>Slide the eggs onto the hash and scatter with chives.</li></ol>
+      
+      <div class="note k"><h5>Kidney notes</h5><p>Smoked paprika and garlic powder replace the salt a hash would normally need. Check the garlic powder is pure garlic, not garlic salt.</p></div>
+    </div>
+  </div>
+  <a class="back" href="#contents">Back to contents</a>
+</article><article class="rec" id="b08" data-meal="Breakfast" data-cuisine="Levantine" data-tags="vegetarian no-cook quick berries make-ahead" data-text="labneh and berry bowl with chia 4 tbsp labneh or thick 3% yogurt 1 cup mixed berries (strawberries, blueberries, raspberries or blackberries) 1 tbsp chia seeds 1/4 tsp vanilla extract monk fruit sweetener, to taste (optional) 2 tbsp unsweetened almond milk mint leaves">
+  <div class="rtop">
+    <img class="rimg" src="img/b08.jpg" alt="Labneh and Berry Bowl with Chia" loading="lazy" width="512" height="342">
+    <div class="rhead">
+      <div class="meta">Breakfast · Levantine · 5 min · serves 1</div>
+      <h3>Labneh and Berry Bowl with Chia</h3>
+      <p class="blurb">A berry breakfast. Make it the night before and it thickens into something closer to a set cream.</p>
+      <div class="tags"><span class="tag">Vegetarian</span><span class="tag">No cooking</span><span class="tag">Quick (30 min or less)</span><span class="tag">Berries</span><span class="tag">Make ahead</span></div>
+      <div class="uses"><b>Portions in one serving:</b> 1 cup berries · 4 tbsp yogurt/labneh · 1 tbsp seeds</div>
+    </div>
+  </div>
+  <div class="rbody">
+    <div class="ingcol"><h4>Ingredients</h4><ul class="ing"><li>4 tbsp labneh or thick 3% yogurt</li><li>1 cup mixed berries (strawberries, blueberries, raspberries or blackberries)</li><li>1 tbsp chia seeds</li><li>1/4 tsp vanilla extract</li><li>monk fruit sweetener, to taste (optional)</li><li>2 tbsp unsweetened almond milk</li><li>mint leaves</li></ul><table class="nt"><caption>Per serving (estimated)</caption><tbody><tr><th scope="row">Calories</th><td>250 kcal</td></tr><tr><th scope="row">Protein</th><td>9 g</td></tr><tr><th scope="row">Total carbs</th><td>24 g</td></tr><tr><th scope="row">Fibre</th><td>9 g</td></tr><tr><th scope="row">Net carbs</th><td>15 g</td></tr><tr><th scope="row">Fat</th><td>9 g</td></tr><tr><th scope="row">Saturated fat</th><td>4.3 g</td></tr><tr class="na"><th scope="row">Sodium</th><td>90 mg<small>5% of daily limit</small></td></tr><tr><th scope="row">Potassium</th><td>450 mg</td></tr><tr><th scope="row">Phosphorus</th><td>210 mg</td></tr>
+    <tr><th scope="row">Purine level</th><td><span class="lvl lvl-low">Low</span></td></tr><tr><th scope="row">Oxalate level</th><td><span class="lvl lvl-moderate">Moderate</span></td></tr>
+  </tbody></table></div>
+    <div class="stepcol"><h4>Preparation</h4><ol class="steps"><li>Stir the chia seeds into the almond milk and leave for 10 minutes, or overnight in the fridge, until they swell into a gel.</li><li>Fold the labneh, vanilla and sweetener (if using) through the chia.</li><li>Spoon into a bowl and pile the berries on top.</li><li>Tear the mint over at the last moment.</li></ol>
+      
+      <div class="note k"><h5>Kidney notes</h5><p>The lowest-sodium breakfast here. Chia adds fibre, which helps with the constipation that low-carb eating and some weight-loss medicines can cause.</p></div>
+    </div>
+  </div>
+  <a class="back" href="#contents">Back to contents</a>
+</article><article class="rec" id="b09" data-meal="Breakfast" data-cuisine="Mediterranean" data-tags="vegetarian" data-text="baked eggs in zucchini boats 2 large eggs 1 large zucchini, halved lengthways 2 tsp olive oil 2 cloves garlic, minced 1 tbsp chopped fresh thyme or 1/2 tsp dried pinch of salt black pepper 2 tbsp chopped parsley squeeze of lemon">
+  <div class="rtop">
+    <img class="rimg" src="img/b09.jpg" alt="Baked Eggs in Zucchini Boats" loading="lazy" width="512" height="342">
+    <div class="rhead">
+      <div class="meta">Breakfast · Mediterranean · 30 min · serves 1</div>
+      <h3>Baked Eggs in Zucchini Boats</h3>
+      <p class="blurb">Worth the oven time on a slow morning, and the boats can be hollowed the night before.</p>
+      <div class="tags"><span class="tag">Vegetarian</span></div>
+      <div class="uses"><b>Portions in one serving:</b> 2 eggs · 2 tsp fat</div>
+    </div>
+  </div>
+  <div class="rbody">
+    <div class="ingcol"><h4>Ingredients</h4><ul class="ing"><li>2 large eggs</li><li>1 large zucchini, halved lengthways</li><li>2 tsp olive oil</li><li>2 cloves garlic, minced</li><li>1 tbsp chopped fresh thyme or 1/2 tsp dried</li><li>pinch of salt</li><li>black pepper</li><li>2 tbsp chopped parsley</li><li>squeeze of lemon</li></ul><table class="nt"><caption>Per serving (estimated)</caption><tbody><tr><th scope="row">Calories</th><td>290 kcal</td></tr><tr><th scope="row">Protein</th><td>16 g</td></tr><tr><th scope="row">Total carbs</th><td>13 g</td></tr><tr><th scope="row">Fibre</th><td>3.5 g</td></tr><tr><th scope="row">Net carbs</th><td>9.5 g</td></tr><tr><th scope="row">Fat</th><td>19 g</td></tr><tr><th scope="row">Saturated fat</th><td>4.5 g</td></tr><tr class="na"><th scope="row">Sodium</th><td>300 mg<small>15% of daily limit</small></td></tr><tr><th scope="row">Potassium</th><td>820 mg</td></tr><tr><th scope="row">Phosphorus</th><td>280 mg</td></tr>
+    <tr><th scope="row">Purine level</th><td><span class="lvl lvl-low">Low</span></td></tr><tr><th scope="row">Oxalate level</th><td><span class="lvl lvl-low">Low</span></td></tr>
+  </tbody></table></div>
+    <div class="stepcol"><h4>Preparation</h4><ol class="steps"><li>Heat the oven to 200°C / 400°F. Scoop a trough down the centre of each zucchini half with a teaspoon, leaving walls about 1 cm thick.</li><li>Rub the zucchini with the olive oil, garlic, thyme, salt and black pepper. Bake cut side up for 12 minutes.</li><li>Take them out and crack an egg into each trough — if the trough looks shallow, deepen it now while the flesh is soft.</li><li>Return to the oven for 10–12 minutes, until the whites are set.</li><li>Parsley and a squeeze of lemon before serving.</li></ol>
+      
+      <div class="note k"><h5>Kidney notes</h5><p>Zucchini is one of the gentlest vegetables available here — low sodium, low purine, low oxalate, and nothing in it works against the current bloodwork.</p></div>
+    </div>
+  </div>
+  <a class="back" href="#contents">Back to contents</a>
+</article><article class="rec" id="b10" data-meal="Breakfast" data-cuisine="Everyday" data-tags="no-cook quick occasional" data-text="smoked salmon and cucumber plate 60 g smoked salmon (look for the lowest-sodium brand) 1/2 cucumber, sliced 2 tbsp cream cheese or labneh 1 tbsp chopped dill 2 tsp capers, rinsed well (optional) 1/4 red onion, sliced paper-thin lemon wedge black pepper">
+  <div class="rtop">
+    <img class="rimg" src="img/b10.jpg" alt="Smoked Salmon and Cucumber Plate" loading="lazy" width="512" height="342">
+    <div class="rhead">
+      <div class="meta">Breakfast · Everyday · 5 min · serves 1</div>
+      <h3>Smoked Salmon and Cucumber Plate</h3>
+      <p class="blurb">An occasional breakfast rather than a regular one — smoked fish is salty by nature.</p>
+      <div class="tags"><span class="tag">No cooking</span><span class="tag">Quick (30 min or less)</span><span class="tag">Occasional only</span></div>
+      <div class="uses"><b>Portions in one serving:</b> 1 protein portion (salmon) · 2 tbsp cream cheese/labneh · 1/4 onion</div>
+    </div>
+  </div>
+  <div class="rbody">
+    <div class="ingcol"><h4>Ingredients</h4><ul class="ing"><li>60 g smoked salmon (look for the lowest-sodium brand)</li><li>1/2 cucumber, sliced</li><li>2 tbsp cream cheese or labneh</li><li>1 tbsp chopped dill</li><li>2 tsp capers, rinsed well (optional)</li><li>1/4 red onion, sliced paper-thin</li><li>lemon wedge</li><li>black pepper</li></ul><table class="nt"><caption>Per serving (estimated)</caption><tbody><tr><th scope="row">Calories</th><td>240 kcal</td></tr><tr><th scope="row">Protein</th><td>17 g</td></tr><tr><th scope="row">Total carbs</th><td>9 g</td></tr><tr><th scope="row">Fibre</th><td>1 g</td></tr><tr><th scope="row">Net carbs</th><td>8 g</td></tr><tr><th scope="row">Fat</th><td>13 g</td></tr><tr><th scope="row">Saturated fat</th><td>6.3 g</td></tr><tr class="na"><th scope="row">Sodium</th><td>790 mg<small>40% of daily limit</small></td></tr><tr><th scope="row">Potassium</th><td>430 mg</td></tr><tr><th scope="row">Phosphorus</th><td>230 mg</td></tr>
+    <tr><th scope="row">Purine level</th><td><span class="lvl lvl-moderate">Moderate</span></td></tr><tr><th scope="row">Oxalate level</th><td><span class="lvl lvl-low">Low</span></td></tr>
+  </tbody></table></div>
+    <div class="stepcol"><h4>Preparation</h4><ol class="steps"><li>Stir the dill through the cream cheese with plenty of black pepper.</li><li>Lay the cucumber slices across the plate and spoon small amounts of the dill cream onto them.</li><li>Drape the salmon over the top in loose folds rather than flat slices.</li><li>Scatter the onion and the rinsed capers over everything.</li><li>Squeeze the lemon at the table, not before — it firms up the salmon if it sits.</li></ol>
+      
+      <div class="note k"><h5>Kidney notes</h5><p>The highest-sodium recipe in this book at roughly 790 mg, which is nearly 40% of the daily limit in one meal. Keep it to once a week, rinse the capers or leave them out, and plan a very low-salt lunch and dinner on the same day.</p></div>
+    </div>
+  </div>
+  <a class="back" href="#contents">Back to contents</a>
+</article></div></section><section class="mealsec" data-sec="Lunch"><div class="wrap"><h2 class="mh">Lunch</h2><article class="rec" id="l01" data-meal="Lunch" data-cuisine="Levantine" data-tags="make-ahead batch" data-text="chicken shish taouk salad bowl 100 g chicken breast, cubed 2 tbsp 3% yogurt juice of 1/2 lemon 2 cloves garlic, crushed 1/2 tsp sweet paprika 1/4 tsp ground coriander 1/4 tsp ground cumin pinch of salt 2 tsp olive oil 3 cups romaine and cabbage, shredded 1/2 cucumber, diced 6 cherry tomatoes, halved 1/4 red onion, thinly sliced handful of parsley and mint">
+  <div class="rtop">
+    <img class="rimg" src="img/l01.jpg" alt="Chicken Shish Taouk Salad Bowl" loading="lazy" width="512" height="342">
+    <div class="rhead">
+      <div class="meta">Lunch · Levantine · 25 min + marinating · serves 1</div>
+      <h3>Chicken Shish Taouk Salad Bowl</h3>
+      <p class="blurb">The marinade does everything here. Yogurt and lemon tenderise the chicken so it needs almost no salt.</p>
+      <div class="tags"><span class="tag">Make ahead</span><span class="tag">Batch cook</span></div>
+      <div class="uses"><b>Portions in one serving:</b> 1 protein portion (chicken) · 2 tsp fat · 2 tbsp yogurt · 1/4 onion</div>
+    </div>
+  </div>
+  <div class="rbody">
+    <div class="ingcol"><h4>Ingredients</h4><ul class="ing"><li>100 g chicken breast, cubed</li><li>2 tbsp 3% yogurt</li><li>juice of 1/2 lemon</li><li>2 cloves garlic, crushed</li><li>1/2 tsp sweet paprika</li><li>1/4 tsp ground coriander</li><li>1/4 tsp ground cumin</li><li>pinch of salt</li><li>2 tsp olive oil</li><li>3 cups romaine and cabbage, shredded</li><li>1/2 cucumber, diced</li><li>6 cherry tomatoes, halved</li><li>1/4 red onion, thinly sliced</li><li>handful of parsley and mint</li></ul><table class="nt"><caption>Per serving (estimated)</caption><tbody><tr><th scope="row">Calories</th><td>360 kcal</td></tr><tr><th scope="row">Protein</th><td>30 g</td></tr><tr><th scope="row">Total carbs</th><td>21 g</td></tr><tr><th scope="row">Fibre</th><td>5.6 g</td></tr><tr><th scope="row">Net carbs</th><td>15.4 g</td></tr><tr><th scope="row">Fat</th><td>14 g</td></tr><tr><th scope="row">Saturated fat</th><td>2.9 g</td></tr><tr class="na"><th scope="row">Sodium</th><td>310 mg<small>16% of daily limit</small></td></tr><tr><th scope="row">Potassium</th><td>920 mg</td></tr><tr><th scope="row">Phosphorus</th><td>330 mg</td></tr>
+    <tr><th scope="row">Purine level</th><td><span class="lvl lvl-moderate">Moderate</span></td></tr><tr><th scope="row">Oxalate level</th><td><span class="lvl lvl-low">Low</span></td></tr>
+  </tbody></table></div>
+    <div class="stepcol"><h4>Preparation</h4><ol class="steps"><li>Mix the yogurt, lemon, garlic, spices and salt. Turn the chicken through it and leave at least 30 minutes, or overnight — the longer the better, and the marinade keeps the meat from drying out.</li><li>Heat a grill pan or skillet over high heat with 1 tsp of the oil. Cook the chicken 3–4 minutes per side until charred at the edges and cooked through. Rest 5 minutes.</li><li>Toss the salad vegetables and herbs with the remaining oil and a squeeze of lemon.</li><li>Pile the chicken on top while still warm, so some of the juices run into the leaves.</li></ol>
+      
+      <div class="note k"><h5>Kidney notes</h5><p>Chicken is a better choice than red meat or shellfish if you have gout or high uric acid. The acid in the marinade does the work salt would otherwise do.</p></div>
+    </div>
+  </div>
+  <a class="back" href="#contents">Back to contents</a>
+</article><article class="rec" id="l02" data-meal="Lunch" data-cuisine="Everyday" data-tags="no-cook quick packable" data-text="tuna salad in cabbage cups 1 tin (about 100 g drained) low-sodium tuna in water 2 tbsp full-fat mayonnaise 1 celery stalk, finely diced 1/4 red onion, finely diced 1 tbsp chopped dill 1 tsp dijon mustard juice of 1/2 lemon black pepper 4 large savoy or napa cabbage leaves 1/2 cucumber, sliced">
+  <div class="rtop">
+    <img class="rimg" src="img/l02.jpg" alt="Tuna Salad in Cabbage Cups" loading="lazy" width="512" height="342">
+    <div class="rhead">
+      <div class="meta">Lunch · Everyday · 10 min · serves 1</div>
+      <h3>Tuna Salad in Cabbage Cups</h3>
+      <p class="blurb">Cabbage leaves hold up far better than lettuce, so this travels and keeps until lunchtime.</p>
+      <div class="tags"><span class="tag">No cooking</span><span class="tag">Quick (30 min or less)</span><span class="tag">Packable</span></div>
+      <div class="uses"><b>Portions in one serving:</b> 1 protein portion (tuna) · 2 tbsp mayonnaise · 1/4 onion</div>
+    </div>
+  </div>
+  <div class="rbody">
+    <div class="ingcol"><h4>Ingredients</h4><ul class="ing"><li>1 tin (about 100 g drained) low-sodium tuna in water</li><li>2 tbsp full-fat mayonnaise</li><li>1 celery stalk, finely diced</li><li>1/4 red onion, finely diced</li><li>1 tbsp chopped dill</li><li>1 tsp Dijon mustard</li><li>juice of 1/2 lemon</li><li>black pepper</li><li>4 large savoy or napa cabbage leaves</li><li>1/2 cucumber, sliced</li></ul><table class="nt"><caption>Per serving (estimated)</caption><tbody><tr><th scope="row">Calories</th><td>380 kcal</td></tr><tr><th scope="row">Protein</th><td>27 g</td></tr><tr><th scope="row">Total carbs</th><td>16 g</td></tr><tr><th scope="row">Fibre</th><td>3 g</td></tr><tr><th scope="row">Net carbs</th><td>13 g</td></tr><tr><th scope="row">Fat</th><td>23 g</td></tr><tr><th scope="row">Saturated fat</th><td>3.7 g</td></tr><tr class="na"><th scope="row">Sodium</th><td>390 mg<small>20% of daily limit</small></td></tr><tr><th scope="row">Potassium</th><td>520 mg</td></tr><tr><th scope="row">Phosphorus</th><td>290 mg</td></tr>
+    <tr><th scope="row">Purine level</th><td><span class="lvl lvl-moderate">Moderate</span></td></tr><tr><th scope="row">Oxalate level</th><td><span class="lvl lvl-low">Low</span></td></tr>
+  </tbody></table></div>
+    <div class="stepcol"><h4>Preparation</h4><ol class="steps"><li>Drain the tuna thoroughly, pressing it against the lid — the liquid carries a surprising amount of the sodium.</li><li>Flake it into a bowl and fold through the mayonnaise, mustard, celery, onion and dill.</li><li>Sharpen with lemon juice and plenty of black pepper. Taste before adding any salt; most tinned tuna needs none.</li><li>Spoon into the cabbage leaves and eat with the cucumber alongside.</li></ol>
+      
+      <div class="note k"><h5>Kidney notes</h5><p>Buy tuna labelled low-sodium or no-salt-added — regular tinned tuna can run three times the sodium. Draining and rinsing removes more still.</p></div>
+    </div>
+  </div>
+  <a class="back" href="#contents">Back to contents</a>
+</article><article class="rec" id="l03" data-meal="Lunch" data-cuisine="Armenian" data-tags="vegetarian batch freezes hydrating" data-text="armenian lentil and herb soup 100 g red lentils, rinsed (50 g dry per serving) 1 onion, chopped 2 cloves garlic, minced 1 tbsp olive oil 1 tsp ground cumin 1/2 tsp ground coriander 1/4 tsp turmeric 4 cups water or unsalted stock 1 large tomato, chopped juice of 1 lemon 1/2 cup chopped parsley 1/4 cup chopped dill 1/4 tsp salt black pepper">
+  <div class="rtop">
+    <img class="rimg" src="img/l03.jpg" alt="Armenian Lentil and Herb Soup" loading="lazy" width="512" height="342">
+    <div class="rhead">
+      <div class="meta">Lunch · Armenian · 40 min · serves 2</div>
+      <h3>Armenian Lentil and Herb Soup</h3>
+      <p class="blurb">Vosp. Make the full pot — it is better on the second day and counts toward the day's fluid.</p>
+      <div class="tags"><span class="tag">Vegetarian</span><span class="tag">Batch cook</span><span class="tag">Freezes</span><span class="tag">Fluid-rich</span></div>
+      <div class="uses"><b>Portions in one serving:</b> 1 plant-protein portion (lentils) · 1.5 tsp fat · 1/2 onion · 1/2 tomato</div>
+    </div>
+  </div>
+  <div class="rbody">
+    <div class="ingcol"><h4>Ingredients</h4><ul class="ing"><li>100 g red lentils, rinsed (50 g dry per serving)</li><li>1 onion, chopped</li><li>2 cloves garlic, minced</li><li>1 tbsp olive oil</li><li>1 tsp ground cumin</li><li>1/2 tsp ground coriander</li><li>1/4 tsp turmeric</li><li>4 cups water or unsalted stock</li><li>1 large tomato, chopped</li><li>juice of 1 lemon</li><li>1/2 cup chopped parsley</li><li>1/4 cup chopped dill</li><li>1/4 tsp salt</li><li>black pepper</li></ul><table class="nt"><caption>Per serving (estimated)</caption><tbody><tr><th scope="row">Calories</th><td>290 kcal</td></tr><tr><th scope="row">Protein</th><td>16 g</td></tr><tr><th scope="row">Total carbs</th><td>38 g</td></tr><tr><th scope="row">Fibre</th><td>8 g</td></tr><tr><th scope="row">Net carbs</th><td>30 g</td></tr><tr><th scope="row">Fat</th><td>7.5 g</td></tr><tr><th scope="row">Saturated fat</th><td>1.1 g</td></tr><tr class="na"><th scope="row">Sodium</th><td>330 mg<small>17% of daily limit</small></td></tr><tr><th scope="row">Potassium</th><td>760 mg</td></tr><tr><th scope="row">Phosphorus</th><td>260 mg</td></tr>
+    <tr><th scope="row">Purine level</th><td><span class="lvl lvl-moderate">Moderate</span></td></tr><tr><th scope="row">Oxalate level</th><td><span class="lvl lvl-low">Low</span></td></tr>
+  </tbody></table></div>
+    <div class="stepcol"><h4>Preparation</h4><ol class="steps"><li>Soften the onion in the olive oil over medium heat for 8 minutes. Add the garlic and spices and stir for a minute.</li><li>Add the lentils, tomato and water. Bring to a boil, then simmer uncovered for 25 minutes, until the lentils have collapsed.</li><li>Add the salt and black pepper. If you want it smooth, blitz half and stir it back in.</li><li>Off the heat, stir in the lemon juice and most of the herbs — adding them off the heat keeps the colour and the lift.</li><li>Scatter the remaining herbs over each bowl.</li></ol>
+      
+      <div class="note k"><h5>Kidney notes</h5><p>Plant protein is easier on the kidneys than meat and produces less acid. Lentils are higher in carbs than most dishes here, so low-carb plans often limit them to a couple of times a week. Use unsalted stock or water; bouillon cubes would multiply the sodium several times over.</p></div>
+    </div>
+  </div>
+  <a class="back" href="#contents">Back to contents</a>
+</article><article class="rec" id="l04" data-meal="Lunch" data-cuisine="Portuguese" data-tags="batch freezes hydrating" data-text="green caldo with chicken 200 g chicken thigh, diced (100 g per serving) 3 cups cauliflower florets 4 cups kale, stems removed, finely shredded 1 onion, chopped 3 cloves garlic, sliced 1 tbsp olive oil 4 cups water or unsalted stock 1 bay leaf 1/4 tsp salt black pepper pinch of chili flakes lemon wedges">
+  <div class="rtop">
+    <img class="rimg" src="img/l04.jpg" alt="Green Caldo with Chicken" loading="lazy" width="512" height="342">
+    <div class="rhead">
+      <div class="meta">Lunch · Portuguese · 35 min · serves 2</div>
+      <h3>Green Caldo with Chicken</h3>
+      <p class="blurb">Caldo verde without the potato — cauliflower blended into the base gives the same body.</p>
+      <div class="tags"><span class="tag">Batch cook</span><span class="tag">Freezes</span><span class="tag">Fluid-rich</span></div>
+      <div class="uses"><b>Portions in one serving:</b> 1 protein portion (chicken) · 1.5 tsp fat · 1/2 onion</div>
+    </div>
+  </div>
+  <div class="rbody">
+    <div class="ingcol"><h4>Ingredients</h4><ul class="ing"><li>200 g chicken thigh, diced (100 g per serving)</li><li>3 cups cauliflower florets</li><li>4 cups kale, stems removed, finely shredded</li><li>1 onion, chopped</li><li>3 cloves garlic, sliced</li><li>1 tbsp olive oil</li><li>4 cups water or unsalted stock</li><li>1 bay leaf</li><li>1/4 tsp salt</li><li>black pepper</li><li>pinch of chili flakes</li><li>lemon wedges</li></ul><table class="nt"><caption>Per serving (estimated)</caption><tbody><tr><th scope="row">Calories</th><td>300 kcal</td></tr><tr><th scope="row">Protein</th><td>24 g</td></tr><tr><th scope="row">Total carbs</th><td>19 g</td></tr><tr><th scope="row">Fibre</th><td>6 g</td></tr><tr><th scope="row">Net carbs</th><td>13 g</td></tr><tr><th scope="row">Fat</th><td>15 g</td></tr><tr><th scope="row">Saturated fat</th><td>3.2 g</td></tr><tr class="na"><th scope="row">Sodium</th><td>350 mg<small>18% of daily limit</small></td></tr><tr><th scope="row">Potassium</th><td>1020 mg</td></tr><tr><th scope="row">Phosphorus</th><td>310 mg</td></tr>
+    <tr><th scope="row">Purine level</th><td><span class="lvl lvl-moderate">Moderate</span></td></tr><tr><th scope="row">Oxalate level</th><td><span class="lvl lvl-low">Low</span></td></tr>
+  </tbody></table></div>
+    <div class="stepcol"><h4>Preparation</h4><ol class="steps"><li>Soften the onion and garlic in the olive oil for 6 minutes. Add the cauliflower, bay leaf and water and simmer 15 minutes, until the cauliflower is very soft.</li><li>Fish out the bay leaf and blend the soup smooth. It should coat the back of a spoon.</li><li>Return to the heat, add the chicken, and simmer 8 minutes until cooked through.</li><li>Add the kale and cook 3–4 minutes more — just until it turns deep green and tender, not grey.</li><li>Season with salt, black pepper and chili. Lemon squeezed into the bowl at the table.</li></ol>
+      
+      <div class="note k"><h5>Kidney notes</h5><p>A fluid-heavy meal, which helps on days when drinking enough is a struggle. High in potassium: fine for most people at stage 3, but not suitable as written if you have been told to limit potassium, which is common with ACE inhibitors, ARBs and finerenone.</p></div>
+    </div>
+  </div>
+  <a class="back" href="#contents">Back to contents</a>
+</article><article class="rec" id="l05" data-meal="Lunch" data-cuisine="Levantine" data-tags="quick" data-text="fattoush with grilled chicken 100 g chicken breast 2 tsp olive oil 2 cups romaine, torn 1/2 cucumber, chopped 6 cherry tomatoes, quartered 4 radishes, sliced 3 spring onions, sliced 1/2 cup parsley, chopped 1/4 cup mint, torn 1 tsp sumac, plus more to finish juice of 1 lemon 1 clove garlic, crushed pinch of salt 1 slice carbonaut bread, torn and toasted (optional)">
+  <div class="rtop">
+    <img class="rimg" src="img/l05.jpg" alt="Fattoush with Grilled Chicken" loading="lazy" width="512" height="342">
+    <div class="rhead">
+      <div class="meta">Lunch · Levantine · 20 min · serves 1</div>
+      <h3>Fattoush with Grilled Chicken</h3>
+      <p class="blurb">Sumac is the whole point. It brings the sourness that would otherwise need salt.</p>
+      <div class="tags"><span class="tag">Quick (30 min or less)</span></div>
+      <div class="uses"><b>Portions in one serving:</b> 1 protein portion (chicken) · 2 tsp fat · Optional: 1 slice Carbonaut bread</div>
+    </div>
+  </div>
+  <div class="rbody">
+    <div class="ingcol"><h4>Ingredients</h4><ul class="ing"><li>100 g chicken breast</li><li>2 tsp olive oil</li><li>2 cups romaine, torn</li><li>1/2 cucumber, chopped</li><li>6 cherry tomatoes, quartered</li><li>4 radishes, sliced</li><li>3 spring onions, sliced</li><li>1/2 cup parsley, chopped</li><li>1/4 cup mint, torn</li><li>1 tsp sumac, plus more to finish</li><li>juice of 1 lemon</li><li>1 clove garlic, crushed</li><li>pinch of salt</li><li>1 slice Carbonaut bread, torn and toasted (optional)</li></ul><table class="nt"><caption>Per serving (estimated)</caption><tbody><tr><th scope="row">Calories</th><td>370 kcal</td></tr><tr><th scope="row">Protein</th><td>30 g</td></tr><tr><th scope="row">Total carbs</th><td>22 g</td></tr><tr><th scope="row">Fibre</th><td>6.5 g</td></tr><tr><th scope="row">Net carbs</th><td>15.5 g</td></tr><tr><th scope="row">Fat</th><td>13 g</td></tr><tr><th scope="row">Saturated fat</th><td>2.3 g</td></tr><tr class="na"><th scope="row">Sodium</th><td>290 mg<small>14% of daily limit</small></td></tr><tr><th scope="row">Potassium</th><td>940 mg</td></tr><tr><th scope="row">Phosphorus</th><td>320 mg</td></tr>
+    <tr><th scope="row">Purine level</th><td><span class="lvl lvl-moderate">Moderate</span></td></tr><tr><th scope="row">Oxalate level</th><td><span class="lvl lvl-low">Low</span></td></tr>
+  </tbody></table></div>
+    <div class="stepcol"><h4>Preparation</h4><ol class="steps"><li>Rub the chicken with 1 tsp oil and a pinch of salt and grill 4 minutes per side. Rest while you build the salad.</li><li>If using the bread, tear it into pieces and toast in a dry pan until crisp at the edges.</li><li>Whisk the lemon juice, remaining oil, garlic and sumac into a dressing.</li><li>Toss the vegetables and herbs with the dressing. Add the toasted bread only at the last moment or it softens.</li><li>Slice the chicken over the top and dust with more sumac.</li></ol>
+      
+      <div class="note k"><h5>Kidney notes</h5><p>Radishes, herbs and sumac give a lot of flavour for almost no sodium. Among the lowest-salt lunches here.</p></div>
+    </div>
+  </div>
+  <a class="back" href="#contents">Back to contents</a>
+</article><article class="rec" id="l06" data-meal="Lunch" data-cuisine="Everyday" data-tags="no-cook quick make-ahead packable" data-text="egg salad lettuce wraps with dill 2 large eggs, hard-boiled and chopped 2 tbsp full-fat mayonnaise 1 tsp dijon mustard 1 celery stalk, finely diced 2 spring onions, sliced 1 tbsp chopped dill 1 tbsp chopped chives squeeze of lemon black pepper 4 large butter lettuce leaves 1/2 cucumber, sliced">
+  <div class="rtop">
+    <img class="rimg" src="img/l06.jpg" alt="Egg Salad Lettuce Wraps with Dill" loading="lazy" width="512" height="342">
+    <div class="rhead">
+      <div class="meta">Lunch · Everyday · 15 min · serves 1</div>
+      <h3>Egg Salad Lettuce Wraps with Dill</h3>
+      <p class="blurb">Boil the eggs at the start of the week and this becomes a two-minute lunch.</p>
+      <div class="tags"><span class="tag">No cooking</span><span class="tag">Quick (30 min or less)</span><span class="tag">Make ahead</span><span class="tag">Packable</span></div>
+      <div class="uses"><b>Portions in one serving:</b> 2 eggs · 2 tbsp mayonnaise</div>
+    </div>
+  </div>
+  <div class="rbody">
+    <div class="ingcol"><h4>Ingredients</h4><ul class="ing"><li>2 large eggs, hard-boiled and chopped</li><li>2 tbsp full-fat mayonnaise</li><li>1 tsp Dijon mustard</li><li>1 celery stalk, finely diced</li><li>2 spring onions, sliced</li><li>1 tbsp chopped dill</li><li>1 tbsp chopped chives</li><li>squeeze of lemon</li><li>black pepper</li><li>4 large butter lettuce leaves</li><li>1/2 cucumber, sliced</li></ul><table class="nt"><caption>Per serving (estimated)</caption><tbody><tr><th scope="row">Calories</th><td>370 kcal</td></tr><tr><th scope="row">Protein</th><td>14 g</td></tr><tr><th scope="row">Total carbs</th><td>11 g</td></tr><tr><th scope="row">Fibre</th><td>2.3 g</td></tr><tr><th scope="row">Net carbs</th><td>8.7 g</td></tr><tr><th scope="row">Fat</th><td>32 g</td></tr><tr><th scope="row">Saturated fat</th><td>6.6 g</td></tr><tr class="na"><th scope="row">Sodium</th><td>330 mg<small>17% of daily limit</small></td></tr><tr><th scope="row">Potassium</th><td>440 mg</td></tr><tr><th scope="row">Phosphorus</th><td>250 mg</td></tr>
+    <tr><th scope="row">Purine level</th><td><span class="lvl lvl-low">Low</span></td></tr><tr><th scope="row">Oxalate level</th><td><span class="lvl lvl-low">Low</span></td></tr>
+  </tbody></table></div>
+    <div class="stepcol"><h4>Preparation</h4><ol class="steps"><li>Lower the eggs into boiling water for 9 minutes, then cool under cold running water. Peel and chop roughly — a few larger pieces make better texture than uniform mince.</li><li>Fold through the mayonnaise, mustard, celery, spring onion and herbs.</li><li>Sharpen with lemon and plenty of black pepper. Taste before salting; it rarely needs any.</li><li>Spoon into the lettuce leaves and eat with cucumber alongside.</li></ol>
+      
+      <div class="note k"><h5>Kidney notes</h5><p>Low sodium if you skip added salt and rely on the mustard and dill. Eggs are moderate in phosphorus — fine at this stage, and worth knowing about if phosphate ever needs limiting.</p></div>
+    </div>
+  </div>
+  <a class="back" href="#contents">Back to contents</a>
+</article><article class="rec" id="l07" data-meal="Lunch" data-cuisine="Armenian" data-tags="batch freezes make-ahead" data-text="turkey-stuffed peppers with cauliflower rice 200 g ground turkey 4 bell peppers, tops cut off and seeded 2 cups cauliflower rice 1 onion, finely chopped 3 cloves garlic, minced 1 tbsp olive oil 1/2 cup chopped parsley 1/4 cup chopped dill 1 tsp dried mint 1/2 tsp ground allspice 1/4 tsp cinnamon 1 large tomato, chopped 1/4 tsp salt black pepper 4 tbsp 3% yogurt, to serve">
+  <div class="rtop">
+    <img class="rimg" src="img/l07.jpg" alt="Turkey-Stuffed Peppers with Cauliflower Rice" loading="lazy" width="512" height="342">
+    <div class="rhead">
+      <div class="meta">Lunch · Armenian · 50 min · serves 2</div>
+      <h3>Turkey-Stuffed Peppers with Cauliflower Rice</h3>
+      <p class="blurb">Dolma logic applied to a pepper. Cauliflower stands in for the rice and nobody misses it.</p>
+      <div class="tags"><span class="tag">Batch cook</span><span class="tag">Freezes</span><span class="tag">Make ahead</span></div>
+      <div class="uses"><b>Portions in one serving:</b> 1 protein portion (turkey) · 1.5 tsp fat · 2 tbsp yogurt · 1/2 onion · 1/2 tomato</div>
+    </div>
+  </div>
+  <div class="rbody">
+    <div class="ingcol"><h4>Ingredients</h4><ul class="ing"><li>200 g ground turkey</li><li>4 bell peppers, tops cut off and seeded</li><li>2 cups cauliflower rice</li><li>1 onion, finely chopped</li><li>3 cloves garlic, minced</li><li>1 tbsp olive oil</li><li>1/2 cup chopped parsley</li><li>1/4 cup chopped dill</li><li>1 tsp dried mint</li><li>1/2 tsp ground allspice</li><li>1/4 tsp cinnamon</li><li>1 large tomato, chopped</li><li>1/4 tsp salt</li><li>black pepper</li><li>4 tbsp 3% yogurt, to serve</li></ul><table class="nt"><caption>Per serving (estimated)</caption><tbody><tr><th scope="row">Calories</th><td>340 kcal</td></tr><tr><th scope="row">Protein</th><td>28 g</td></tr><tr><th scope="row">Total carbs</th><td>30 g</td></tr><tr><th scope="row">Fibre</th><td>9 g</td></tr><tr><th scope="row">Net carbs</th><td>21 g</td></tr><tr><th scope="row">Fat</th><td>16 g</td></tr><tr><th scope="row">Saturated fat</th><td>3.8 g</td></tr><tr class="na"><th scope="row">Sodium</th><td>310 mg<small>16% of daily limit</small></td></tr><tr><th scope="row">Potassium</th><td>1080 mg</td></tr><tr><th scope="row">Phosphorus</th><td>330 mg</td></tr>
+    <tr><th scope="row">Purine level</th><td><span class="lvl lvl-moderate">Moderate</span></td></tr><tr><th scope="row">Oxalate level</th><td><span class="lvl lvl-low">Low</span></td></tr>
+  </tbody></table></div>
+    <div class="stepcol"><h4>Preparation</h4><ol class="steps"><li>Heat the oven to 190°C / 375°F. Soften the onion in the olive oil for 6 minutes, then add the garlic, allspice and cinnamon for a minute more.</li><li>Add the turkey and brown it, breaking it up as you go, about 6 minutes.</li><li>Stir in the cauliflower rice, tomato, salt and black pepper. Cook 4 minutes, then take off the heat and fold through the herbs and dried mint.</li><li>Stand the peppers in a baking dish and pack the filling in firmly. Replace the tops.</li><li>Add a splash of water to the dish, cover with foil, and bake 30 minutes. Uncover for the last 10 minutes to colour the tops.</li><li>Serve with the yogurt spooned over.</li></ol>
+      
+      <div class="note k"><h5>Kidney notes</h5><p>Turkey is lower in purines than red meat. The allspice-and-cinnamon combination is what makes this taste seasoned rather than bland at only 1/4 tsp of salt across two servings.</p></div>
+    </div>
+  </div>
+  <a class="back" href="#contents">Back to contents</a>
+</article><article class="rec" id="l08" data-meal="Lunch" data-cuisine="Portuguese" data-tags="vegetarian quick" data-text="grilled zucchini with queijo fresco 2 medium zucchini, sliced lengthways into ribbons 60 g queijo fresco or fresh mozzarella 2 tsp olive oil 2 cloves garlic, thinly sliced 1 tbsp red wine vinegar 1 tbsp chopped fresh oregano or 1 tsp dried pinch of chili flakes 1 tbsp pine nuts or chopped walnuts, toasted black pepper handful of basil or mint">
+  <div class="rtop">
+    <img class="rimg" src="img/l08.jpg" alt="Grilled Zucchini with Queijo Fresco" loading="lazy" width="512" height="342">
+    <div class="rhead">
+      <div class="meta">Lunch · Portuguese · 20 min · serves 1</div>
+      <h3>Grilled Zucchini with Queijo Fresco</h3>
+      <p class="blurb">A light lunch that leans on char rather than salt for its flavour.</p>
+      <div class="tags"><span class="tag">Vegetarian</span><span class="tag">Quick (30 min or less)</span></div>
+      <div class="uses"><b>Portions in one serving:</b> 60 g fresh cheese · 1 tbsp pine nuts · 2 tsp fat</div>
+    </div>
+  </div>
+  <div class="rbody">
+    <div class="ingcol"><h4>Ingredients</h4><ul class="ing"><li>2 medium zucchini, sliced lengthways into ribbons</li><li>60 g queijo fresco or fresh mozzarella</li><li>2 tsp olive oil</li><li>2 cloves garlic, thinly sliced</li><li>1 tbsp red wine vinegar</li><li>1 tbsp chopped fresh oregano or 1 tsp dried</li><li>pinch of chili flakes</li><li>1 tbsp pine nuts or chopped walnuts, toasted</li><li>black pepper</li><li>handful of basil or mint</li></ul><table class="nt"><caption>Per serving (estimated)</caption><tbody><tr><th scope="row">Calories</th><td>320 kcal</td></tr><tr><th scope="row">Protein</th><td>15 g</td></tr><tr><th scope="row">Total carbs</th><td>18 g</td></tr><tr><th scope="row">Fibre</th><td>5 g</td></tr><tr><th scope="row">Net carbs</th><td>13 g</td></tr><tr><th scope="row">Fat</th><td>24 g</td></tr><tr><th scope="row">Saturated fat</th><td>6.8 g</td></tr><tr class="na"><th scope="row">Sodium</th><td>180 mg<small>9% of daily limit</small></td></tr><tr><th scope="row">Potassium</th><td>1150 mg</td></tr><tr><th scope="row">Phosphorus</th><td>290 mg</td></tr>
+    <tr><th scope="row">Purine level</th><td><span class="lvl lvl-low">Low</span></td></tr><tr><th scope="row">Oxalate level</th><td><span class="lvl lvl-low">Low</span></td></tr>
+  </tbody></table></div>
+    <div class="stepcol"><h4>Preparation</h4><ol class="steps"><li>Heat a grill pan until very hot. Brush the zucchini with 1 tsp of the oil and grill 2–3 minutes per side, until striped dark brown. Don't crowd the pan.</li><li>Lay the ribbons on a plate as they come off, overlapping slightly.</li><li>Warm the remaining oil gently with the garlic and chili for a minute — it should sizzle but not brown — then stir in the vinegar and oregano.</li><li>Spoon the dressing over the warm zucchini and leave 5 minutes to absorb.</li><li>Tear the cheese over the top, scatter the nuts and herbs, and finish with black pepper.</li></ol>
+      
+      <div class="note k"><h5>Kidney notes</h5><p>One of the lowest-sodium lunches in the book. Queijo fresco at around 100 mg per 100 g is a fraction of what a cured cheese would add.</p></div>
+    </div>
+  </div>
+  <a class="back" href="#contents">Back to contents</a>
+</article><article class="rec" id="l09" data-meal="Lunch" data-cuisine="Everyday" data-tags="quick" data-text="shirataki chicken alfredo with broccoli 100 g chicken breast, sliced 1 packet nu or liviva shirataki noodles 2 cups broccoli florets 2 tbsp heavy cream 2 tbsp grated parmesan 2 cloves garlic, minced 2 tsp butter 1/4 tsp black pepper pinch of nutmeg squeeze of lemon 1 tbsp chopped parsley">
+  <div class="rtop">
+    <img class="rimg" src="img/l09.jpg" alt="Shirataki Chicken Alfredo with Broccoli" loading="lazy" width="512" height="342">
+    <div class="rhead">
+      <div class="meta">Lunch · Everyday · 25 min · serves 1</div>
+      <h3>Shirataki Chicken Alfredo with Broccoli</h3>
+      <p class="blurb">Rinse and dry-fry the noodles properly and they stop tasting like a compromise.</p>
+      <div class="tags"><span class="tag">Quick (30 min or less)</span></div>
+      <div class="uses"><b>Portions in one serving:</b> 1 protein portion (chicken) · 2 tsp butter · 2 tbsp cream · 2 tbsp parmesan</div>
+    </div>
+  </div>
+  <div class="rbody">
+    <div class="ingcol"><h4>Ingredients</h4><ul class="ing"><li>100 g chicken breast, sliced</li><li>1 packet NU or Liviva shirataki noodles</li><li>2 cups broccoli florets</li><li>2 tbsp heavy cream</li><li>2 tbsp grated parmesan</li><li>2 cloves garlic, minced</li><li>2 tsp butter</li><li>1/4 tsp black pepper</li><li>pinch of nutmeg</li><li>squeeze of lemon</li><li>1 tbsp chopped parsley</li></ul><table class="nt"><caption>Per serving (estimated)</caption><tbody><tr><th scope="row">Calories</th><td>430 kcal</td></tr><tr><th scope="row">Protein</th><td>32 g</td></tr><tr><th scope="row">Total carbs</th><td>19 g</td></tr><tr><th scope="row">Fibre</th><td>8 g</td></tr><tr><th scope="row">Net carbs</th><td>11 g</td></tr><tr><th scope="row">Fat</th><td>25 g</td></tr><tr><th scope="row">Saturated fat</th><td>14.8 g</td></tr><tr class="na"><th scope="row">Sodium</th><td>400 mg<small>20% of daily limit</small></td></tr><tr><th scope="row">Potassium</th><td>680 mg</td></tr><tr><th scope="row">Phosphorus</th><td>380 mg</td></tr>
+    <tr><th scope="row">Purine level</th><td><span class="lvl lvl-moderate">Moderate</span></td></tr><tr><th scope="row">Oxalate level</th><td><span class="lvl lvl-low">Low</span></td></tr>
+  </tbody></table></div>
+    <div class="stepcol"><h4>Preparation</h4><ol class="steps"><li>Drain the noodles, rinse them under cold water for a full minute, then dry-fry in a hot non-stick pan for 3–4 minutes until they squeak and no moisture remains. This step is what makes the difference.</li><li>Steam the broccoli 4 minutes until bright green and still firm.</li><li>Melt the butter in the pan and cook the chicken 5–6 minutes until golden. Add the garlic for the last 30 seconds.</li><li>Pour in the cream and let it bubble and thicken for a minute. Stir in the parmesan, black pepper and nutmeg off the heat.</li><li>Return the noodles and broccoli to the pan and toss until coated. Finish with lemon and parsley.</li></ol>
+      
+      <div class="note k"><h5>Kidney notes</h5><p>Parmesan is salty, so 2 tbsp is the ceiling here — a jarred Alfredo sauce would push this meal past 900 mg of sodium on its own. Making the sauce from cream keeps it under 400.</p></div>
+    </div>
+  </div>
+  <a class="back" href="#contents">Back to contents</a>
+</article><article class="rec" id="l10" data-meal="Lunch" data-cuisine="Levantine" data-tags="make-ahead packable quick" data-text="cauliflower tabbouleh with chicken 100 g cooked chicken breast, diced 1 cup cauliflower rice, raw 2 cups flat-leaf parsley, very finely chopped 1/2 cup mint, finely chopped 1 large tomato, finely diced and drained 3 spring onions, thinly sliced juice of 1 lemon 2 tsp olive oil 1/2 tsp ground allspice pinch of salt black pepper">
+  <div class="rtop">
+    <img class="rimg" src="img/l10.jpg" alt="Cauliflower Tabbouleh with Chicken" loading="lazy" width="512" height="342">
+    <div class="rhead">
+      <div class="meta">Lunch · Levantine · 20 min · serves 1</div>
+      <h3>Cauliflower Tabbouleh with Chicken</h3>
+      <p class="blurb">Tabbouleh is mostly parsley anyway, so swapping the bulgur for cauliflower changes less than you would think.</p>
+      <div class="tags"><span class="tag">Make ahead</span><span class="tag">Packable</span><span class="tag">Quick (30 min or less)</span></div>
+      <div class="uses"><b>Portions in one serving:</b> 1 protein portion (chicken) · 2 tsp fat · 1 tomato</div>
+    </div>
+  </div>
+  <div class="rbody">
+    <div class="ingcol"><h4>Ingredients</h4><ul class="ing"><li>100 g cooked chicken breast, diced</li><li>1 cup cauliflower rice, raw</li><li>2 cups flat-leaf parsley, very finely chopped</li><li>1/2 cup mint, finely chopped</li><li>1 large tomato, finely diced and drained</li><li>3 spring onions, thinly sliced</li><li>juice of 1 lemon</li><li>2 tsp olive oil</li><li>1/2 tsp ground allspice</li><li>pinch of salt</li><li>black pepper</li></ul><table class="nt"><caption>Per serving (estimated)</caption><tbody><tr><th scope="row">Calories</th><td>350 kcal</td></tr><tr><th scope="row">Protein</th><td>31 g</td></tr><tr><th scope="row">Total carbs</th><td>27 g</td></tr><tr><th scope="row">Fibre</th><td>9 g</td></tr><tr><th scope="row">Net carbs</th><td>18 g</td></tr><tr><th scope="row">Fat</th><td>13 g</td></tr><tr><th scope="row">Saturated fat</th><td>2.3 g</td></tr><tr class="na"><th scope="row">Sodium</th><td>300 mg<small>15% of daily limit</small></td></tr><tr><th scope="row">Potassium</th><td>1100 mg</td></tr><tr><th scope="row">Phosphorus</th><td>340 mg</td></tr>
+    <tr><th scope="row">Purine level</th><td><span class="lvl lvl-moderate">Moderate</span></td></tr><tr><th scope="row">Oxalate level</th><td><span class="lvl lvl-moderate">Moderate</span></td></tr>
+  </tbody></table></div>
+    <div class="stepcol"><h4>Preparation</h4><ol class="steps"><li>Pulse or chop the cauliflower to the size of couscous grains. Toast it briefly in a dry pan for 3 minutes to take off the raw edge, then cool.</li><li>Chop the parsley by hand rather than in a processor — a processor bruises it and turns the salad dark.</li><li>Drain the diced tomato in a sieve for a few minutes so the salad doesn't go watery.</li><li>Combine everything with the lemon, oil, allspice, salt and black pepper.</li><li>Let it sit 10 minutes before eating. It improves as the cauliflower takes up the lemon.</li></ol>
+      
+      <div class="note k"><h5>Kidney notes</h5><p>Parsley in this quantity contributes real potassium, vitamin C and folate — useful on a plan that cuts out most fruit and grains.</p></div>
+    </div>
+  </div>
+  <a class="back" href="#contents">Back to contents</a>
+</article></div></section><section class="mealsec" data-sec="Dinner"><div class="wrap"><h2 class="mh">Dinner</h2><article class="rec" id="d01" data-meal="Dinner" data-cuisine="Everyday" data-tags="quick one-pan" data-text="baked salmon with lemon, dill and asparagus 100 g salmon fillet 12 asparagus spears, woody ends snapped off 2 tsp olive oil 1/2 lemon, half sliced and half for juice 2 tbsp chopped dill 2 cloves garlic, sliced pinch of salt black pepper 2 tbsp 3% yogurt mixed with 1 tsp dill (optional)">
+  <div class="rtop">
+    <img class="rimg" src="img/d01.jpg" alt="Baked Salmon with Lemon, Dill and Asparagus" loading="lazy" width="512" height="342">
+    <div class="rhead">
+      <div class="meta">Dinner · Everyday · 25 min · serves 1</div>
+      <h3>Baked Salmon with Lemon, Dill and Asparagus</h3>
+      <p class="blurb">The default dinner. One tray, nothing to watch, and almost no salt needed.</p>
+      <div class="tags"><span class="tag">Quick (30 min or less)</span><span class="tag">One pan</span></div>
+      <div class="uses"><b>Portions in one serving:</b> 1 protein portion (salmon) · 2 tsp fat · Optional: 2 tbsp yogurt</div>
+    </div>
+  </div>
+  <div class="rbody">
+    <div class="ingcol"><h4>Ingredients</h4><ul class="ing"><li>100 g salmon fillet</li><li>12 asparagus spears, woody ends snapped off</li><li>2 tsp olive oil</li><li>1/2 lemon, half sliced and half for juice</li><li>2 tbsp chopped dill</li><li>2 cloves garlic, sliced</li><li>pinch of salt</li><li>black pepper</li><li>2 tbsp 3% yogurt mixed with 1 tsp dill (optional)</li></ul><table class="nt"><caption>Per serving (estimated)</caption><tbody><tr><th scope="row">Calories</th><td>370 kcal</td></tr><tr><th scope="row">Protein</th><td>27 g</td></tr><tr><th scope="row">Total carbs</th><td>12 g</td></tr><tr><th scope="row">Fibre</th><td>4 g</td></tr><tr><th scope="row">Net carbs</th><td>8 g</td></tr><tr><th scope="row">Fat</th><td>22 g</td></tr><tr><th scope="row">Saturated fat</th><td>4.3 g</td></tr><tr class="na"><th scope="row">Sodium</th><td>240 mg<small>12% of daily limit</small></td></tr><tr><th scope="row">Potassium</th><td>1040 mg</td></tr><tr><th scope="row">Phosphorus</th><td>400 mg</td></tr>
+    <tr><th scope="row">Purine level</th><td><span class="lvl lvl-moderate">Moderate</span></td></tr><tr><th scope="row">Oxalate level</th><td><span class="lvl lvl-low">Low</span></td></tr>
+  </tbody></table></div>
+    <div class="stepcol"><h4>Preparation</h4><ol class="steps"><li>Heat the oven to 200°C / 400°F. Toss the asparagus with 1 tsp of the oil, the garlic and black pepper, and spread across one side of a lined tray.</li><li>Set the salmon on the other side, skin down. Rub with the remaining oil, a pinch of salt and black pepper, and lay the lemon slices over it.</li><li>Bake 12–14 minutes. The salmon is done when it flakes under gentle pressure but the centre still looks slightly darker — it keeps cooking off the heat.</li><li>Scatter the dill over everything and squeeze the remaining lemon half across the tray.</li><li>Serve with the dill yogurt alongside if you want a sauce.</li></ol>
+      
+      <div class="note k"><h5>Kidney notes</h5><p>Oily fish twice a week is one of the few dietary changes with good evidence behind it for both heart and kidney health. Salmon is moderate in purines — fine at this frequency, unlike shellfish.</p></div>
+    </div>
+  </div>
+  <a class="back" href="#contents">Back to contents</a>
+</article><article class="rec" id="d02" data-meal="Dinner" data-cuisine="Portuguese" data-tags="quick" data-text="portuguese grilled white fish with peppers 200 g white fish fillet (hake, cod or haddock) 2 red peppers, quartered 1 tbsp olive oil 4 cloves garlic, thinly sliced 1 tbsp red wine vinegar 1 tsp sweet paprika 1 bay leaf pinch of salt black pepper 2 tbsp chopped coriander or parsley lemon wedges">
+  <div class="rtop">
+    <img class="rimg" src="img/d02.jpg" alt="Portuguese Grilled White Fish with Peppers" loading="lazy" width="512" height="342">
+    <div class="rhead">
+      <div class="meta">Dinner · Portuguese · 30 min · serves 1</div>
+      <h3>Portuguese Grilled White Fish with Peppers</h3>
+      <p class="blurb">Grilled fish, roasted peppers, a lot of garlic and olive oil. The whole method is restraint.</p>
+      <div class="tags"><span class="tag">Quick (30 min or less)</span></div>
+      <div class="uses"><b>Portions in one serving:</b> 1 protein portion (white fish, 200 g) · 1 tbsp fat</div>
+    </div>
+  </div>
+  <div class="rbody">
+    <div class="ingcol"><h4>Ingredients</h4><ul class="ing"><li>200 g white fish fillet (hake, cod or haddock)</li><li>2 red peppers, quartered</li><li>1 tbsp olive oil</li><li>4 cloves garlic, thinly sliced</li><li>1 tbsp red wine vinegar</li><li>1 tsp sweet paprika</li><li>1 bay leaf</li><li>pinch of salt</li><li>black pepper</li><li>2 tbsp chopped coriander or parsley</li><li>lemon wedges</li></ul><table class="nt"><caption>Per serving (estimated)</caption><tbody><tr><th scope="row">Calories</th><td>380 kcal</td></tr><tr><th scope="row">Protein</th><td>34 g</td></tr><tr><th scope="row">Total carbs</th><td>21 g</td></tr><tr><th scope="row">Fibre</th><td>5.5 g</td></tr><tr><th scope="row">Net carbs</th><td>15.5 g</td></tr><tr><th scope="row">Fat</th><td>15.5 g</td></tr><tr><th scope="row">Saturated fat</th><td>2.3 g</td></tr><tr class="na"><th scope="row">Sodium</th><td>270 mg<small>14% of daily limit</small></td></tr><tr><th scope="row">Potassium</th><td>1180 mg</td></tr><tr><th scope="row">Phosphorus</th><td>400 mg</td></tr>
+    <tr><th scope="row">Purine level</th><td><span class="lvl lvl-moderate">Moderate</span></td></tr><tr><th scope="row">Oxalate level</th><td><span class="lvl lvl-low">Low</span></td></tr>
+  </tbody></table></div>
+    <div class="stepcol"><h4>Preparation</h4><ol class="steps"><li>Roast the peppers at 220°C / 425°F with 1 tsp of the oil for 20 minutes, until blistered and collapsing. Slice into strips.</li><li>While they roast, warm the remaining oil in a small pan with the garlic and bay leaf over low heat for 5 minutes. The garlic should go pale gold, never brown.</li><li>Take the pan off the heat and stir in the vinegar and paprika. This is the dressing.</li><li>Season the fish with a pinch of salt and black pepper and grill or pan-sear it 3–4 minutes per side, depending on thickness.</li><li>Lay the fish over the peppers and spoon the warm garlic dressing over everything. Herbs and lemon to finish.</li></ol>
+      
+      <div class="note k"><h5>Kidney notes</h5><p>White fish is the lowest-purine animal protein available, which matters if you have gout or high uric acid. Because it is so lean, a 200 g portion gives roughly the same protein as 100 g of salmon or chicken.</p></div>
+    </div>
+  </div>
+  <a class="back" href="#contents">Back to contents</a>
+</article><article class="rec" id="d03" data-meal="Dinner" data-cuisine="Levantine" data-tags="batch make-ahead" data-text="chicken kebab with toum and grilled vegetables 200 g chicken breast, cubed 2 tbsp 3% yogurt juice of 1 lemon 1 tsp ground cumin 1/2 tsp cinnamon 1/8 tsp salt 2 zucchini, thickly sliced 2 bell peppers, in chunks 1 onion, in wedges 1 tbsp olive oil black pepper for the toum (makes about 6 tbsp; serve 1 tbsp each and refrigerate the rest up to a week): 4 cloves garlic, 1/4 tsp salt, juice of 1/2 lemon, 3 tbsp olive oil added very slowly">
+  <div class="rtop">
+    <img class="rimg" src="img/d03.jpg" alt="Chicken Kebab with Toum and Grilled Vegetables" loading="lazy" width="512" height="342">
+    <div class="rhead">
+      <div class="meta">Dinner · Levantine · 30 min + marinating · serves 2</div>
+      <h3>Chicken Kebab with Toum and Grilled Vegetables</h3>
+      <p class="blurb">Toum is the garlic sauce that makes this. It needs no salt at all and keeps a week in the fridge.</p>
+      <div class="tags"><span class="tag">Batch cook</span><span class="tag">Make ahead</span></div>
+      <div class="uses"><b>Portions in one serving:</b> 1 protein portion (chicken) · 1 tbsp fat (incl. toum) · 1 tbsp yogurt · 1/2 onion</div>
+    </div>
+  </div>
+  <div class="rbody">
+    <div class="ingcol"><h4>Ingredients</h4><ul class="ing"><li>200 g chicken breast, cubed</li><li>2 tbsp 3% yogurt</li><li>juice of 1 lemon</li><li>1 tsp ground cumin</li><li>1/2 tsp cinnamon</li><li>1/8 tsp salt</li><li>2 zucchini, thickly sliced</li><li>2 bell peppers, in chunks</li><li>1 onion, in wedges</li><li>1 tbsp olive oil</li><li>black pepper</li><li>For the toum (makes about 6 tbsp; serve 1 tbsp each and refrigerate the rest up to a week): 4 cloves garlic, 1/4 tsp salt, juice of 1/2 lemon, 3 tbsp olive oil added very slowly</li></ul><table class="nt"><caption>Per serving (estimated)</caption><tbody><tr><th scope="row">Calories</th><td>410 kcal</td></tr><tr><th scope="row">Protein</th><td>31 g</td></tr><tr><th scope="row">Total carbs</th><td>22 g</td></tr><tr><th scope="row">Fibre</th><td>5.3 g</td></tr><tr><th scope="row">Net carbs</th><td>16.7 g</td></tr><tr><th scope="row">Fat</th><td>18 g</td></tr><tr><th scope="row">Saturated fat</th><td>3.3 g</td></tr><tr class="na"><th scope="row">Sodium</th><td>330 mg<small>17% of daily limit</small></td></tr><tr><th scope="row">Potassium</th><td>1020 mg</td></tr><tr><th scope="row">Phosphorus</th><td>350 mg</td></tr>
+    <tr><th scope="row">Purine level</th><td><span class="lvl lvl-moderate">Moderate</span></td></tr><tr><th scope="row">Oxalate level</th><td><span class="lvl lvl-low">Low</span></td></tr>
+  </tbody></table></div>
+    <div class="stepcol"><h4>Preparation</h4><ol class="steps"><li>Marinate the chicken in the yogurt, lemon, cumin, cinnamon and salt for at least an hour.</li><li>For the toum, pound the garlic with the salt into a smooth paste. Add the lemon juice, then dribble in the oil a few drops at a time while working it constantly — rushing the oil splits the sauce.</li><li>Toss the vegetables with the olive oil and black pepper. Grill them 4–5 minutes per side until charred.</li><li>Thread the chicken onto skewers and grill 10–12 minutes, turning, until cooked through and blackened at the edges.</li><li>Serve with 1 tablespoon of toum each. Keep the rest in a sealed jar in the fridge for up to a week.</li></ol>
+      
+      <div class="note k"><h5>Kidney notes</h5><p>Raw garlic in the toum gives enormous flavour for no sodium. Make a batch and keep it in the fridge; it rescues plain grilled food all week.</p></div>
+    </div>
+  </div>
+  <a class="back" href="#contents">Back to contents</a>
+</article><article class="rec" id="d04" data-meal="Dinner" data-cuisine="Armenian" data-tags="batch freezes make-ahead" data-text="armenian turkey patties with cucumber yogurt 200 g ground turkey 1/2 onion, grated and squeezed dry 3 cloves garlic, minced 1/2 cup chopped parsley 1/4 cup chopped dill 1 tsp dried mint 1/2 tsp ground allspice 1/4 tsp salt black pepper 2 tsp olive oil for the sauce: 4 tbsp 3% yogurt, 1/2 cucumber grated and squeezed dry, 1 clove garlic, 1 tbsp chopped mint green salad, to serve">
+  <div class="rtop">
+    <img class="rimg" src="img/d04.jpg" alt="Armenian Turkey Patties with Cucumber Yogurt" loading="lazy" width="512" height="342">
+    <div class="rhead">
+      <div class="meta">Dinner · Armenian · 30 min · serves 2</div>
+      <h3>Armenian Turkey Patties with Cucumber Yogurt</h3>
+      <p class="blurb">Grated onion, not chopped — it melts into the meat and keeps the patties from drying out.</p>
+      <div class="tags"><span class="tag">Batch cook</span><span class="tag">Freezes</span><span class="tag">Make ahead</span></div>
+      <div class="uses"><b>Portions in one serving:</b> 1 protein portion (turkey) · 1 tsp fat · 2 tbsp yogurt · 1/4 onion</div>
+    </div>
+  </div>
+  <div class="rbody">
+    <div class="ingcol"><h4>Ingredients</h4><ul class="ing"><li>200 g ground turkey</li><li>1/2 onion, grated and squeezed dry</li><li>3 cloves garlic, minced</li><li>1/2 cup chopped parsley</li><li>1/4 cup chopped dill</li><li>1 tsp dried mint</li><li>1/2 tsp ground allspice</li><li>1/4 tsp salt</li><li>black pepper</li><li>2 tsp olive oil</li><li>For the sauce: 4 tbsp 3% yogurt, 1/2 cucumber grated and squeezed dry, 1 clove garlic, 1 tbsp chopped mint</li><li>Green salad, to serve</li></ul><table class="nt"><caption>Per serving (estimated)</caption><tbody><tr><th scope="row">Calories</th><td>330 kcal</td></tr><tr><th scope="row">Protein</th><td>29 g</td></tr><tr><th scope="row">Total carbs</th><td>10 g</td></tr><tr><th scope="row">Fibre</th><td>3 g</td></tr><tr><th scope="row">Net carbs</th><td>7 g</td></tr><tr><th scope="row">Fat</th><td>13.5 g</td></tr><tr><th scope="row">Saturated fat</th><td>3.5 g</td></tr><tr class="na"><th scope="row">Sodium</th><td>310 mg<small>16% of daily limit</small></td></tr><tr><th scope="row">Potassium</th><td>700 mg</td></tr><tr><th scope="row">Phosphorus</th><td>330 mg</td></tr>
+    <tr><th scope="row">Purine level</th><td><span class="lvl lvl-moderate">Moderate</span></td></tr><tr><th scope="row">Oxalate level</th><td><span class="lvl lvl-low">Low</span></td></tr>
+  </tbody></table></div>
+    <div class="stepcol"><h4>Preparation</h4><ol class="steps"><li>Mix the turkey with the grated onion, garlic, herbs, mint, allspice, salt and black pepper. Work it briefly with your hands until it just holds together — overworking makes it dense.</li><li>Shape into 6 flat patties and chill 15 minutes if you have time; they hold their shape better.</li><li>Stir the yogurt sauce ingredients together and leave to sit.</li><li>Heat the oil in a skillet over medium. Cook the patties 4–5 minutes per side, pressing them flat once, until deeply browned.</li><li>Serve with the cucumber yogurt and a green salad.</li></ol>
+      
+      <div class="note k"><h5>Kidney notes</h5><p>Ground turkey made at home avoids the salt and phosphate additives in supermarket burgers and sausages, which can carry several times this sodium.</p></div>
+    </div>
+  </div>
+  <a class="back" href="#contents">Back to contents</a>
+</article><article class="rec" id="d05" data-meal="Dinner" data-cuisine="Everyday" data-tags="vegetarian quick one-pan" data-text="ginger tofu and vegetable stir-fry 100 g firm tofu, pressed and cubed 2 cups broccoli florets 1 red pepper, sliced 1 cup cabbage, shredded 4 mushrooms, sliced 2 tsp sesame oil 1 tbsp fresh ginger, julienned 3 cloves garlic, sliced 1 tbsp rice vinegar 1 tsp low-sodium soy sauce or coconut aminos pinch of chili flakes 1 tsp sesame seeds 2 spring onions, sliced">
+  <div class="rtop">
+    <img class="rimg" src="img/d05.jpg" alt="Ginger Tofu and Vegetable Stir-Fry" loading="lazy" width="512" height="342">
+    <div class="rhead">
+      <div class="meta">Dinner · Everyday · 25 min · serves 1</div>
+      <h3>Ginger Tofu and Vegetable Stir-Fry</h3>
+      <p class="blurb">The hardest part of a low-sodium stir-fry is replacing the soy sauce. Ginger, garlic and vinegar do most of it.</p>
+      <div class="tags"><span class="tag">Vegetarian</span><span class="tag">Quick (30 min or less)</span><span class="tag">One pan</span></div>
+      <div class="uses"><b>Portions in one serving:</b> 1 plant-protein portion (tofu) · 2 tsp fat</div>
+    </div>
+  </div>
+  <div class="rbody">
+    <div class="ingcol"><h4>Ingredients</h4><ul class="ing"><li>100 g firm tofu, pressed and cubed</li><li>2 cups broccoli florets</li><li>1 red pepper, sliced</li><li>1 cup cabbage, shredded</li><li>4 mushrooms, sliced</li><li>2 tsp sesame oil</li><li>1 tbsp fresh ginger, julienned</li><li>3 cloves garlic, sliced</li><li>1 tbsp rice vinegar</li><li>1 tsp low-sodium soy sauce or coconut aminos</li><li>pinch of chili flakes</li><li>1 tsp sesame seeds</li><li>2 spring onions, sliced</li></ul><table class="nt"><caption>Per serving (estimated)</caption><tbody><tr><th scope="row">Calories</th><td>340 kcal</td></tr><tr><th scope="row">Protein</th><td>20 g</td></tr><tr><th scope="row">Total carbs</th><td>31 g</td></tr><tr><th scope="row">Fibre</th><td>9.5 g</td></tr><tr><th scope="row">Net carbs</th><td>21.5 g</td></tr><tr><th scope="row">Fat</th><td>19 g</td></tr><tr><th scope="row">Saturated fat</th><td>2.8 g</td></tr><tr class="na"><th scope="row">Sodium</th><td>310 mg<small>16% of daily limit</small></td></tr><tr><th scope="row">Potassium</th><td>1050 mg</td></tr><tr><th scope="row">Phosphorus</th><td>300 mg</td></tr>
+    <tr><th scope="row">Purine level</th><td><span class="lvl lvl-moderate">Moderate</span></td></tr><tr><th scope="row">Oxalate level</th><td><span class="lvl lvl-moderate">Moderate</span></td></tr>
+  </tbody></table></div>
+    <div class="stepcol"><h4>Preparation</h4><ol class="steps"><li>Press the tofu between paper towels under a weight for 15 minutes. Dry tofu browns; wet tofu steams.</li><li>Heat 1 tsp of the oil in a wok or wide skillet until almost smoking. Brown the tofu on all sides, 6–8 minutes, then set aside.</li><li>Add the remaining oil, then the ginger and garlic for 20 seconds — they burn quickly at this heat.</li><li>Add the broccoli, pepper, cabbage and mushrooms and stir-fry 5–6 minutes, keeping everything moving, until just tender with some bite left.</li><li>Return the tofu, add the vinegar, soy sauce and chili, and toss once. Finish with sesame seeds and spring onions.</li></ol>
+      
+      <div class="note k"><h5>Kidney notes</h5><p>Plant protein produces less acid load than meat, which matters more at stage 3b. Use low-sodium soy sauce and only a teaspoon — regular soy sauce carries about 900 mg of sodium per tablespoon.</p></div>
+    </div>
+  </div>
+  <a class="back" href="#contents">Back to contents</a>
+</article><article class="rec" id="d06" data-meal="Dinner" data-cuisine="Mediterranean" data-tags="one-pan" data-text="baked cod with tomato, olives and oregano 200 g cod or hake fillet 1 large tomato, chopped 1 zucchini, sliced 1/2 red onion, sliced 8 black olives, rinsed and halved 2 cloves garlic, sliced 2 tsp olive oil 1 tsp dried oregano pinch of chili flakes black pepper 2 tbsp chopped parsley lemon wedges">
+  <div class="rtop">
+    <img class="rimg" src="img/d06.jpg" alt="Baked Cod with Tomato, Olives and Oregano" loading="lazy" width="512" height="342">
+    <div class="rhead">
+      <div class="meta">Dinner · Mediterranean · 35 min · serves 1</div>
+      <h3>Baked Cod with Tomato, Olives and Oregano</h3>
+      <p class="blurb">Everything goes in one dish and comes out looking like more effort than it was.</p>
+      <div class="tags"><span class="tag">One pan</span></div>
+      <div class="uses"><b>Portions in one serving:</b> 1 protein portion (white fish, 200 g) · 2 tsp fat · 1 tomato · 1/2 onion</div>
+    </div>
+  </div>
+  <div class="rbody">
+    <div class="ingcol"><h4>Ingredients</h4><ul class="ing"><li>200 g cod or hake fillet</li><li>1 large tomato, chopped</li><li>1 zucchini, sliced</li><li>1/2 red onion, sliced</li><li>8 black olives, rinsed and halved</li><li>2 cloves garlic, sliced</li><li>2 tsp olive oil</li><li>1 tsp dried oregano</li><li>pinch of chili flakes</li><li>black pepper</li><li>2 tbsp chopped parsley</li><li>lemon wedges</li></ul><table class="nt"><caption>Per serving (estimated)</caption><tbody><tr><th scope="row">Calories</th><td>350 kcal</td></tr><tr><th scope="row">Protein</th><td>35 g</td></tr><tr><th scope="row">Total carbs</th><td>21 g</td></tr><tr><th scope="row">Fibre</th><td>5 g</td></tr><tr><th scope="row">Net carbs</th><td>16 g</td></tr><tr><th scope="row">Fat</th><td>13 g</td></tr><tr><th scope="row">Saturated fat</th><td>1.9 g</td></tr><tr class="na"><th scope="row">Sodium</th><td>380 mg<small>19% of daily limit</small></td></tr><tr><th scope="row">Potassium</th><td>1150 mg</td></tr><tr><th scope="row">Phosphorus</th><td>410 mg</td></tr>
+    <tr><th scope="row">Purine level</th><td><span class="lvl lvl-moderate">Moderate</span></td></tr><tr><th scope="row">Oxalate level</th><td><span class="lvl lvl-low">Low</span></td></tr>
+  </tbody></table></div>
+    <div class="stepcol"><h4>Preparation</h4><ol class="steps"><li>Heat the oven to 200°C / 400°F. Toss the tomato, zucchini, onion, garlic, oregano, chili and 1 tsp of the oil in a baking dish. Roast 15 minutes.</li><li>Rinse the olives under cold water — this removes a surprising amount of their brine.</li><li>Push the vegetables aside, nestle the fish into the dish, and brush it with the remaining oil and black pepper. Scatter the olives around.</li><li>Bake 12–14 minutes more, until the fish flakes.</li><li>Parsley over the top, lemon at the table. No salt needed — the olives carry it.</li></ol>
+      
+      <div class="note k"><h5>Kidney notes</h5><p>The olives are the only salt in this dish, which is why rinsing them matters. Eight olives contribute roughly 250 mg of sodium even after rinsing, so count them rather than eyeballing.</p></div>
+    </div>
+  </div>
+  <a class="back" href="#contents">Back to contents</a>
+</article><article class="rec" id="d07" data-meal="Dinner" data-cuisine="Armenian" data-tags="batch one-pan" data-text="cauliflower pilaf with chicken and herbs 200 g chicken thigh, diced 4 cups cauliflower rice 1 onion, chopped 3 cloves garlic, minced 1 tbsp olive oil 1/2 tsp ground cumin 1/2 tsp ground coriander 1/4 tsp cinnamon 1/4 tsp turmeric 1/4 tsp salt black pepper 1/2 cup chopped parsley 1/4 cup chopped dill 1 tbsp toasted pine nuts or slivered almonds juice of 1/2 lemon">
+  <div class="rtop">
+    <img class="rimg" src="img/d07.jpg" alt="Cauliflower Pilaf with Chicken and Herbs" loading="lazy" width="512" height="342">
+    <div class="rhead">
+      <div class="meta">Dinner · Armenian · 30 min · serves 2</div>
+      <h3>Cauliflower Pilaf with Chicken and Herbs</h3>
+      <p class="blurb">Toasting the cauliflower dry before anything else goes in is what keeps it from turning to mush.</p>
+      <div class="tags"><span class="tag">Batch cook</span><span class="tag">One pan</span></div>
+      <div class="uses"><b>Portions in one serving:</b> 1 protein portion (chicken) · 1.5 tsp fat · 1/2 tbsp pine nuts · 1/2 onion</div>
+    </div>
+  </div>
+  <div class="rbody">
+    <div class="ingcol"><h4>Ingredients</h4><ul class="ing"><li>200 g chicken thigh, diced</li><li>4 cups cauliflower rice</li><li>1 onion, chopped</li><li>3 cloves garlic, minced</li><li>1 tbsp olive oil</li><li>1/2 tsp ground cumin</li><li>1/2 tsp ground coriander</li><li>1/4 tsp cinnamon</li><li>1/4 tsp turmeric</li><li>1/4 tsp salt</li><li>black pepper</li><li>1/2 cup chopped parsley</li><li>1/4 cup chopped dill</li><li>1 tbsp toasted pine nuts or slivered almonds</li><li>juice of 1/2 lemon</li></ul><table class="nt"><caption>Per serving (estimated)</caption><tbody><tr><th scope="row">Calories</th><td>370 kcal</td></tr><tr><th scope="row">Protein</th><td>27 g</td></tr><tr><th scope="row">Total carbs</th><td>20 g</td></tr><tr><th scope="row">Fibre</th><td>5.6 g</td></tr><tr><th scope="row">Net carbs</th><td>14.4 g</td></tr><tr><th scope="row">Fat</th><td>18.4 g</td></tr><tr><th scope="row">Saturated fat</th><td>3.5 g</td></tr><tr class="na"><th scope="row">Sodium</th><td>310 mg<small>16% of daily limit</small></td></tr><tr><th scope="row">Potassium</th><td>1090 mg</td></tr><tr><th scope="row">Phosphorus</th><td>350 mg</td></tr>
+    <tr><th scope="row">Purine level</th><td><span class="lvl lvl-moderate">Moderate</span></td></tr><tr><th scope="row">Oxalate level</th><td><span class="lvl lvl-low">Low</span></td></tr>
+  </tbody></table></div>
+    <div class="stepcol"><h4>Preparation</h4><ol class="steps"><li>Toast the cauliflower rice in a dry wide pan over medium-high heat for 5 minutes, stirring, until it smells nutty and loses its raw wetness. Tip it out.</li><li>Add the oil and brown the chicken for 6–7 minutes. Add the onion and cook 5 minutes more.</li><li>Stir in the garlic and all the spices for a minute until fragrant.</li><li>Return the cauliflower, add the salt and black pepper, and toss everything together over the heat for 3 minutes.</li><li>Off the heat, fold through the herbs, nuts and lemon juice.</li></ol>
+      
+      <div class="note k"><h5>Kidney notes</h5><p>The spice blend is doing the work of salt. A pilaf made with stock cubes instead would carry roughly four times the sodium.</p></div>
+    </div>
+  </div>
+  <a class="back" href="#contents">Back to contents</a>
+</article><article class="rec" id="d08" data-meal="Dinner" data-cuisine="Armenian" data-tags="batch freezes make-ahead" data-text="stuffed zucchini, dolma-style 200 g ground turkey or lean beef 4 medium zucchini, halved and hollowed 1 onion, finely chopped 3 cloves garlic, minced 1 tbsp olive oil 1 cup cauliflower rice 1 large tomato, chopped 1/2 cup chopped parsley 1/4 cup chopped dill 1 tsp dried mint 1/2 tsp ground allspice 1/4 tsp salt black pepper 4 tbsp 3% yogurt, to serve">
+  <div class="rtop">
+    <img class="rimg" src="img/d08.jpg" alt="Stuffed Zucchini, Dolma-Style" loading="lazy" width="512" height="342">
+    <div class="rhead">
+      <div class="meta">Dinner · Armenian · 55 min · serves 2</div>
+      <h3>Stuffed Zucchini, Dolma-Style</h3>
+      <p class="blurb">Worth a slow evening. The hollowed zucchini can be prepped a day ahead.</p>
+      <div class="tags"><span class="tag">Batch cook</span><span class="tag">Freezes</span><span class="tag">Make ahead</span></div>
+      <div class="uses"><b>Portions in one serving:</b> 1 protein portion (turkey) · 1.5 tsp fat · 2 tbsp yogurt · 1/2 onion · 1/2 tomato</div>
+    </div>
+  </div>
+  <div class="rbody">
+    <div class="ingcol"><h4>Ingredients</h4><ul class="ing"><li>200 g ground turkey or lean beef</li><li>4 medium zucchini, halved and hollowed</li><li>1 onion, finely chopped</li><li>3 cloves garlic, minced</li><li>1 tbsp olive oil</li><li>1 cup cauliflower rice</li><li>1 large tomato, chopped</li><li>1/2 cup chopped parsley</li><li>1/4 cup chopped dill</li><li>1 tsp dried mint</li><li>1/2 tsp ground allspice</li><li>1/4 tsp salt</li><li>black pepper</li><li>4 tbsp 3% yogurt, to serve</li></ul><table class="nt"><caption>Per serving (estimated)</caption><tbody><tr><th scope="row">Calories</th><td>350 kcal</td></tr><tr><th scope="row">Protein</th><td>28 g</td></tr><tr><th scope="row">Total carbs</th><td>25 g</td></tr><tr><th scope="row">Fibre</th><td>7.3 g</td></tr><tr><th scope="row">Net carbs</th><td>17.7 g</td></tr><tr><th scope="row">Fat</th><td>16 g</td></tr><tr><th scope="row">Saturated fat</th><td>3.8 g</td></tr><tr class="na"><th scope="row">Sodium</th><td>320 mg<small>16% of daily limit</small></td></tr><tr><th scope="row">Potassium</th><td>1140 mg</td></tr><tr><th scope="row">Phosphorus</th><td>340 mg</td></tr>
+    <tr><th scope="row">Purine level</th><td><span class="lvl lvl-moderate">Moderate</span></td></tr><tr><th scope="row">Oxalate level</th><td><span class="lvl lvl-low">Low</span></td></tr>
+  </tbody></table></div>
+    <div class="stepcol"><h4>Preparation</h4><ol class="steps"><li>Heat the oven to 190°C / 375°F. Hollow the zucchini with a teaspoon, leaving walls about 1 cm thick. Chop the scooped flesh and keep it.</li><li>Soften the onion in the oil for 6 minutes, then add the garlic and allspice for a minute.</li><li>Brown the meat, breaking it up. Add the chopped zucchini flesh, cauliflower rice, tomato, salt and black pepper and cook 5 minutes.</li><li>Off the heat, fold through the parsley, dill and dried mint.</li><li>Pack the filling into the zucchini halves and arrange in a baking dish with a splash of water. Cover with foil and bake 30 minutes, then uncover for 10 minutes.</li><li>Serve with the yogurt.</li></ol>
+      
+      <div class="note k"><h5>Kidney notes</h5><p>Turkey is the better choice over beef if you have gout or high uric acid, since red meat is among the higher-purine foods. If you do use beef, use half the amount.</p></div>
+    </div>
+  </div>
+  <a class="back" href="#contents">Back to contents</a>
+</article><article class="rec" id="d09" data-meal="Dinner" data-cuisine="Everyday" data-tags="one-pan" data-text="mushroom and thyme chicken with cauliflower mash 100 g chicken breast 8 chestnut mushrooms, sliced 3 cups cauliflower florets 2 tsp butter 1 tsp olive oil 2 cloves garlic, minced 2 tbsp heavy cream 1 tbsp fresh thyme leaves 1 tbsp chopped parsley pinch of salt black pepper squeeze of lemon">
+  <div class="rtop">
+    <img class="rimg" src="img/d09.jpg" alt="Mushroom and Thyme Chicken with Cauliflower Mash" loading="lazy" width="512" height="342">
+    <div class="rhead">
+      <div class="meta">Dinner · Everyday · 35 min · serves 1</div>
+      <h3>Mushroom and Thyme Chicken with Cauliflower Mash</h3>
+      <p class="blurb">The closest thing here to comfort food. The mash needs to be squeezed dry or it turns to soup.</p>
+      <div class="tags"><span class="tag">One pan</span></div>
+      <div class="uses"><b>Portions in one serving:</b> 1 protein portion (chicken) · 2 tsp butter + 1 tsp oil · 2 tbsp cream</div>
+    </div>
+  </div>
+  <div class="rbody">
+    <div class="ingcol"><h4>Ingredients</h4><ul class="ing"><li>100 g chicken breast</li><li>8 chestnut mushrooms, sliced</li><li>3 cups cauliflower florets</li><li>2 tsp butter</li><li>1 tsp olive oil</li><li>2 cloves garlic, minced</li><li>2 tbsp heavy cream</li><li>1 tbsp fresh thyme leaves</li><li>1 tbsp chopped parsley</li><li>pinch of salt</li><li>black pepper</li><li>squeeze of lemon</li></ul><table class="nt"><caption>Per serving (estimated)</caption><tbody><tr><th scope="row">Calories</th><td>460 kcal</td></tr><tr><th scope="row">Protein</th><td>31 g</td></tr><tr><th scope="row">Total carbs</th><td>24 g</td></tr><tr><th scope="row">Fibre</th><td>7 g</td></tr><tr><th scope="row">Net carbs</th><td>17 g</td></tr><tr><th scope="row">Fat</th><td>27 g</td></tr><tr><th scope="row">Saturated fat</th><td>13.6 g</td></tr><tr class="na"><th scope="row">Sodium</th><td>330 mg<small>17% of daily limit</small></td></tr><tr><th scope="row">Potassium</th><td>1200 mg</td></tr><tr><th scope="row">Phosphorus</th><td>390 mg</td></tr>
+    <tr><th scope="row">Purine level</th><td><span class="lvl lvl-moderate">Moderate</span></td></tr><tr><th scope="row">Oxalate level</th><td><span class="lvl lvl-low">Low</span></td></tr>
+  </tbody></table></div>
+    <div class="stepcol"><h4>Preparation</h4><ol class="steps"><li>Steam the cauliflower 12 minutes until completely soft. Tip into a clean tea towel and squeeze out as much water as you can — this is the step people skip and then wonder why the mash is thin.</li><li>Blend the cauliflower with 1 tsp of the butter, a pinch of salt and black pepper until smooth.</li><li>Season the chicken and sear it in the olive oil over medium-high heat, 5 minutes per side. Rest it on a plate.</li><li>In the same pan, melt the remaining butter and cook the mushrooms hard for 6 minutes without stirring much, until deeply browned. Add the garlic and thyme for a minute.</li><li>Pour in the cream, scrape the base of the pan, and let it bubble for a minute. Squeeze in the lemon.</li><li>Slice the chicken over the mash and spoon the mushrooms and sauce across.</li></ol>
+      
+      <div class="note k"><h5>Kidney notes</h5><p>Browning the mushrooms properly builds savoury depth that would otherwise come from stock or salt. Mushrooms are moderate in purines — fine at this quantity, worth not doubling.</p></div>
+    </div>
+  </div>
+  <a class="back" href="#contents">Back to contents</a>
+</article><article class="rec" id="d10" data-meal="Dinner" data-cuisine="Mediterranean" data-tags="batch freezes make-ahead" data-text="baked eggplant with tomato and turkey 200 g ground turkey 2 medium eggplants, sliced 1.5 cm thick 1 onion, chopped 3 cloves garlic, minced 1 tbsp olive oil 1 large tomato, chopped 2 tbsp tomato paste (no added salt) 1 tsp dried oregano 1/2 tsp cinnamon 1/4 tsp ground allspice 1/4 tsp salt black pepper 2 tbsp grated parmesan 2 tbsp chopped parsley">
+  <div class="rtop">
+    <img class="rimg" src="img/d10.jpg" alt="Baked Eggplant with Tomato and Turkey" loading="lazy" width="512" height="342">
+    <div class="rhead">
+      <div class="meta">Dinner · Mediterranean · 50 min · serves 2</div>
+      <h3>Baked Eggplant with Tomato and Turkey</h3>
+      <p class="blurb">Moussaka stripped back to what matters — no potato, no béchamel, and better for it.</p>
+      <div class="tags"><span class="tag">Batch cook</span><span class="tag">Freezes</span><span class="tag">Make ahead</span></div>
+      <div class="uses"><b>Portions in one serving:</b> 1 protein portion (turkey) · 1.5 tsp fat · 1 tbsp parmesan · 1/2 onion · 1/2 tomato</div>
+    </div>
+  </div>
+  <div class="rbody">
+    <div class="ingcol"><h4>Ingredients</h4><ul class="ing"><li>200 g ground turkey</li><li>2 medium eggplants, sliced 1.5 cm thick</li><li>1 onion, chopped</li><li>3 cloves garlic, minced</li><li>1 tbsp olive oil</li><li>1 large tomato, chopped</li><li>2 tbsp tomato paste (no added salt)</li><li>1 tsp dried oregano</li><li>1/2 tsp cinnamon</li><li>1/4 tsp ground allspice</li><li>1/4 tsp salt</li><li>black pepper</li><li>2 tbsp grated parmesan</li><li>2 tbsp chopped parsley</li></ul><table class="nt"><caption>Per serving (estimated)</caption><tbody><tr><th scope="row">Calories</th><td>380 kcal</td></tr><tr><th scope="row">Protein</th><td>28 g</td></tr><tr><th scope="row">Total carbs</th><td>31 g</td></tr><tr><th scope="row">Fibre</th><td>11 g</td></tr><tr><th scope="row">Net carbs</th><td>20 g</td></tr><tr><th scope="row">Fat</th><td>16.5 g</td></tr><tr><th scope="row">Saturated fat</th><td>4.2 g</td></tr><tr class="na"><th scope="row">Sodium</th><td>390 mg<small>20% of daily limit</small></td></tr><tr><th scope="row">Potassium</th><td>1240 mg</td></tr><tr><th scope="row">Phosphorus</th><td>360 mg</td></tr>
+    <tr><th scope="row">Purine level</th><td><span class="lvl lvl-moderate">Moderate</span></td></tr><tr><th scope="row">Oxalate level</th><td><span class="lvl lvl-low">Low</span></td></tr>
+  </tbody></table></div>
+    <div class="stepcol"><h4>Preparation</h4><ol class="steps"><li>Heat the oven to 200°C / 400°F. Brush the eggplant slices with half the oil and roast 20 minutes, turning once, until golden and collapsing.</li><li>Meanwhile, soften the onion in the remaining oil for 6 minutes. Add the garlic, oregano, cinnamon and allspice for a minute.</li><li>Brown the turkey, then stir in the tomato, tomato paste, salt and black pepper. Simmer 10 minutes until thick.</li><li>Layer the eggplant and meat sauce in a baking dish, finishing with eggplant. Scatter the parmesan over the top.</li><li>Bake 15 minutes until bubbling and browned. Rest 5 minutes before cutting — it holds together far better.</li><li>Parsley over the top.</li></ol>
+      
+      <div class="note k"><h5>Kidney notes</h5><p>Check the tomato paste label — most supermarket brands add salt, and some add more sodium per tablespoon than a whole serving should carry. Buy one where tomatoes are the only ingredient.</p></div>
+    </div>
+  </div>
+  <a class="back" href="#contents">Back to contents</a>
+</article></div></section>
+
+<style>
+.snacks{border-top:1px solid var(--line);padding:40px 0 56px}
+.snacks h2{font-size:clamp(30px,5vw,42px)}
+.snacks .sub{color:var(--muted);max-width:72ch;margin:8px 0 0;font-size:15px}
+.trap{background:var(--flag-soft);border-left:3px solid var(--flag);padding:12px 16px;border-radius:0 6px 6px 0;font-size:14.5px;max-width:80ch;margin:14px 0 24px}
+.slist{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:18px}
+.snack{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.snack h4{font-family:var(--display);font-size:19px;text-transform:none;letter-spacing:0;color:var(--ink);font-weight:500;margin:4px 0 10px}
+.snack h5{margin:10px 0 4px;font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--accent)}
+.ing.sm li{font-size:13.5px;padding:4px 0}
+.steps.sm li{font-size:14px;margin-bottom:6px}
+.sgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-top:12px}
+.sgrid div{border:1px solid var(--line);border-radius:6px;padding:5px 7px;background:var(--paper)}
+.sgrid div.na{background:var(--flag-soft)}
+.sgrid b{display:block;font-size:13px;white-space:nowrap;font-variant-numeric:tabular-nums}
+.sgrid span{font-size:10px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);font-weight:700}
+.suses{font-size:13.5px;margin:10px 0 0}
+.snote{font-size:13.5px;margin:8px 0 0;padding-top:8px;border-top:1px solid var(--line)}
+footer{border-top:1px solid var(--line);padding:24px 0 44px;color:var(--muted);font-size:13.5px}
+@media print{.planner,.contents,.back{display:none}body{background:#fff;color:#000}.rec{break-inside:avoid-page}.mealsec{break-before:page}}
+</style>
+<section class="snacks" id="snacks"><div class="wrap">
+  <h2>Twenty snacks</h2>
+  <p class="sub">Small, measured snacks. Nutrition is per serving.</p>
+  <div class="trap"><strong>Count portions across the whole day.</strong> If you follow a portion-controlled plan, nuts, seeds, cheese and yogurt are usually counted per day, not per snack. Ten almonds as a snack may be the whole day's nuts.</div>
+  <div class="slist"><article class="snack" id="s01">
+  <div class="meta">Levantine · 5 min</div>
+  <h4>Cucumber Coins with Labneh and Za'atar</h4>
+  <h5>Ingredients</h5><ul class="ing sm"><li>1/2 cucumber</li><li>2 tbsp labneh</li><li>1/2 tsp za'atar (salt not the first ingredient)</li><li>a few mint leaves</li><li>black pepper</li></ul>
+  <h5>Preparation</h5><ol class="steps sm"><li>Slice the cucumber into coins about 1 cm thick and pat them dry so the labneh sits on top.</li><li>Put a small spoonful of labneh on each coin.</li><li>Dust with za'atar and black pepper and top with a torn mint leaf.</li></ol>
+  <div class="sgrid"><div><b>70</b><span>kcal</span></div><div><b>3 g</b><span>Protein</span></div><div><b>4 g</b><span>Net carbs</span></div><div><b>1 g</b><span>Fibre</span></div><div><b>4 g</b><span>Fat</span></div><div class="na"><b>60 mg</b><span>Sodium</span></div><div><b>230 mg</b><span>Potassium</span></div><div><b>70 mg</b><span>Phosphorus</span></div></div>
+  <p class="suses"><b>Portions:</b> 2 tbsp labneh</p>
+  <p class="snote">Check the za'atar label. Some blends list salt first and can carry 150 mg in half a teaspoon.</p>
+</article><article class="snack" id="s02">
+  <div class="meta">Everyday · 1 min</div>
+  <h4>Ten Almonds and a Few Berries</h4>
+  <h5>Ingredients</h5><ul class="ing sm"><li>10 unsalted almonds</li><li>1/2 cup strawberries (optional)</li></ul>
+  <h5>Preparation</h5><ol class="steps sm"><li>Count out ten almonds rather than pouring from the bag.</li><li>Add half a cup of strawberries if you like, or eat the almonds alone.</li></ol>
+  <div class="sgrid"><div><b>95</b><span>kcal</span></div><div><b>3 g</b><span>Protein</span></div><div><b>5 g</b><span>Net carbs</span></div><div><b>3 g</b><span>Fibre</span></div><div><b>6 g</b><span>Fat</span></div><div class="na"><b>1 mg</b><span>Sodium</span></div><div><b>220 mg</b><span>Potassium</span></div><div><b>70 mg</b><span>Phosphorus</span></div></div>
+  <p class="suses"><b>Portions:</b> 10 almonds</p>
+  <p class="snote">Almonds are moderately high in oxalate. If you count nuts as a daily portion, ten is the day's amount, not a per-snack one.</p>
+</article><article class="snack" id="s03">
+  <div class="meta">Levantine · 3 min</div>
+  <h4>Celery Sticks with Garlic Toum</h4>
+  <h5>Ingredients</h5><ul class="ing sm"><li>2 celery stalks</li><li>1 tsp toum (from the Chicken Kebab recipe)</li></ul>
+  <h5>Preparation</h5><ol class="steps sm"><li>Cut the celery into finger-length batons.</li><li>Serve with a teaspoon of toum for dipping. It is very strong, so a little goes a long way.</li></ol>
+  <div class="sgrid"><div><b>50</b><span>kcal</span></div><div><b>0.5 g</b><span>Protein</span></div><div><b>1.7 g</b><span>Net carbs</span></div><div><b>1.3 g</b><span>Fibre</span></div><div><b>4.5 g</b><span>Fat</span></div><div class="na"><b>95 mg</b><span>Sodium</span></div><div><b>210 mg</b><span>Potassium</span></div><div><b>20 mg</b><span>Phosphorus</span></div></div>
+  <p class="suses"><b>Portions:</b> 1 tsp toum</p>
+  <p class="snote">Celery carries some natural sodium (about 30 mg a stalk), but the toum adds almost none.</p>
+</article><article class="snack" id="s04">
+  <div class="meta">Levantine · 12 min</div>
+  <h4>Hard-Boiled Egg with Sumac</h4>
+  <h5>Ingredients</h5><ul class="ing sm"><li>1 large egg</li><li>1/4 tsp sumac</li><li>squeeze of lemon</li><li>black pepper</li></ul>
+  <h5>Preparation</h5><ol class="steps sm"><li>Lower the egg into boiling water for 9 minutes, then cool under cold running water and peel.</li><li>Halve it and dust with sumac and black pepper.</li><li>Squeeze a little lemon over just before eating.</li></ol>
+  <div class="sgrid"><div><b>75</b><span>kcal</span></div><div><b>6 g</b><span>Protein</span></div><div><b>0.6 g</b><span>Net carbs</span></div><div><b>0 g</b><span>Fibre</span></div><div><b>5 g</b><span>Fat</span></div><div class="na"><b>70 mg</b><span>Sodium</span></div><div><b>70 mg</b><span>Potassium</span></div><div><b>95 mg</b><span>Phosphorus</span></div></div>
+  <p class="suses"><b>Portions:</b> 1 egg</p>
+  <p class="snote">Sumac in place of salt is the easiest swap on this plan. Boil several eggs at once and keep them peeled in the fridge for up to 5 days.</p>
+</article><article class="snack" id="s05">
+  <div class="meta">Portuguese · 3 min</div>
+  <h4>Queijo Fresco with Tomato and Oregano</h4>
+  <h5>Ingredients</h5><ul class="ing sm"><li>30 g queijo fresco (one fingerbreadth)</li><li>1/2 tomato, sliced</li><li>1 tsp olive oil</li><li>pinch of dried oregano</li><li>black pepper</li></ul>
+  <h5>Preparation</h5><ol class="steps sm"><li>Lay the tomato slices on a small plate.</li><li>Break the cheese over them.</li><li>Drizzle with the olive oil, crush the oregano between your fingers over the top, and add black pepper.</li></ol>
+  <div class="sgrid"><div><b>95</b><span>kcal</span></div><div><b>4 g</b><span>Protein</span></div><div><b>2.3 g</b><span>Net carbs</span></div><div><b>0.7 g</b><span>Fibre</span></div><div><b>8 g</b><span>Fat</span></div><div class="na"><b>35 mg</b><span>Sodium</span></div><div><b>200 mg</b><span>Potassium</span></div><div><b>70 mg</b><span>Phosphorus</span></div></div>
+  <p class="suses"><b>Portions:</b> 30 g fresh cheese, 1 tsp olive oil, 1/2 tomato</p>
+  <p class="snote">At about 100 mg sodium per 100 g, queijo fresco is one of the few cheeses that fits easily.</p>
+</article><article class="snack" id="s06">
+  <div class="meta">Mediterranean · 3 min</div>
+  <h4>Radishes with Butter and Black Pepper</h4>
+  <h5>Ingredients</h5><ul class="ing sm"><li>8 radishes</li><li>1 tsp unsalted butter, softened</li><li>black pepper</li></ul>
+  <h5>Preparation</h5><ol class="steps sm"><li>Wash and halve the radishes.</li><li>Spread a thin scrape of butter on each cut side.</li><li>Grind black pepper over generously.</li></ol>
+  <div class="sgrid"><div><b>45</b><span>kcal</span></div><div><b>0.5 g</b><span>Protein</span></div><div><b>1.2 g</b><span>Net carbs</span></div><div><b>0.8 g</b><span>Fibre</span></div><div><b>4 g</b><span>Fat</span></div><div class="na"><b>28 mg</b><span>Sodium</span></div><div><b>170 mg</b><span>Potassium</span></div><div><b>15 mg</b><span>Phosphorus</span></div></div>
+  <p class="suses"><b>Portions:</b> 1 tsp butter</p>
+  <p class="snote">Traditionally served with flaky salt. Leave it out; the pepper carries it.</p>
+</article><article class="snack" id="s07">
+  <div class="meta">Everyday · 2 min + 20 min resting</div>
+  <h4>Chia Pudding with Almond Milk</h4>
+  <h5>Ingredients</h5><ul class="ing sm"><li>1 tbsp chia seeds</li><li>1/3 cup unsweetened almond milk</li><li>1/4 tsp vanilla extract</li><li>pinch of cinnamon</li><li>monk fruit sweetener, to taste (optional)</li></ul>
+  <h5>Preparation</h5><ol class="steps sm"><li>Stir the chia, almond milk, vanilla and cinnamon together in a small jar.</li><li>Stir again after 5 minutes to break up any clumps.</li><li>Leave at least 20 minutes, or overnight in the fridge, until thick.</li></ol>
+  <div class="sgrid"><div><b>70</b><span>kcal</span></div><div><b>2.5 g</b><span>Protein</span></div><div><b>1 g</b><span>Net carbs</span></div><div><b>4 g</b><span>Fibre</span></div><div><b>5 g</b><span>Fat</span></div><div class="na"><b>60 mg</b><span>Sodium</span></div><div><b>100 mg</b><span>Potassium</span></div><div><b>105 mg</b><span>Phosphorus</span></div></div>
+  <p class="suses"><b>Portions:</b> 1 tbsp chia seeds</p>
+  <p class="snote">A good source of fibre, which helps with the constipation that low-carb eating often causes.</p>
+</article><article class="snack" id="s08">
+  <div class="meta">Mediterranean · 10 min</div>
+  <h4>Grilled Zucchini Ribbons with Lemon</h4>
+  <h5>Ingredients</h5><ul class="ing sm"><li>1 medium zucchini</li><li>1 tsp olive oil</li><li>juice of 1/4 lemon</li><li>a few mint leaves</li><li>black pepper</li></ul>
+  <h5>Preparation</h5><ol class="steps sm"><li>Slice the zucchini lengthways into thin ribbons with a vegetable peeler or knife.</li><li>Brush with the oil and grill in a very hot pan, 1–2 minutes per side, until striped.</li><li>Dress while warm with lemon, mint and pepper. Keeps 3 days in the fridge and is good cold.</li></ol>
+  <div class="sgrid"><div><b>75</b><span>kcal</span></div><div><b>2 g</b><span>Protein</span></div><div><b>4 g</b><span>Net carbs</span></div><div><b>2 g</b><span>Fibre</span></div><div><b>5 g</b><span>Fat</span></div><div class="na"><b>15 mg</b><span>Sodium</span></div><div><b>520 mg</b><span>Potassium</span></div><div><b>70 mg</b><span>Phosphorus</span></div></div>
+  <p class="suses"><b>Portions:</b> 1 tsp olive oil</p>
+  <p class="snote">The lowest-sodium cooked snack here. Zucchini is fairly high in potassium, which is fine unless you have been told to limit it.</p>
+</article><article class="snack" id="s09">
+  <div class="meta">Armenian · 2 min</div>
+  <h4>Yogurt with Cinnamon and Walnut</h4>
+  <h5>Ingredients</h5><ul class="ing sm"><li>3 tbsp 3% plain yogurt</li><li>1/4 tsp cinnamon</li><li>2 walnut halves, chopped</li></ul>
+  <h5>Preparation</h5><ol class="steps sm"><li>Stir the cinnamon through the yogurt.</li><li>Scatter the chopped walnut over the top.</li></ol>
+  <div class="sgrid"><div><b>75</b><span>kcal</span></div><div><b>3 g</b><span>Protein</span></div><div><b>2.5 g</b><span>Net carbs</span></div><div><b>0.5 g</b><span>Fibre</span></div><div><b>5.5 g</b><span>Fat</span></div><div class="na"><b>25 mg</b><span>Sodium</span></div><div><b>120 mg</b><span>Potassium</span></div><div><b>75 mg</b><span>Phosphorus</span></div></div>
+  <p class="suses"><b>Portions:</b> 3 tbsp yogurt, 2 walnut halves</p>
+  <p class="snote">Cinnamon makes unsweetened yogurt taste sweeter than it is.</p>
+</article><article class="snack" id="s10">
+  <div class="meta">Mediterranean · 3 min + 10 min resting</div>
+  <h4>Cherry Tomatoes with Olive Oil and Basil</h4>
+  <h5>Ingredients</h5><ul class="ing sm"><li>8 cherry tomatoes</li><li>1 tsp olive oil</li><li>4 basil leaves, torn</li><li>black pepper</li></ul>
+  <h5>Preparation</h5><ol class="steps sm"><li>Halve the tomatoes into a small bowl.</li><li>Add the oil, basil and pepper and toss.</li><li>Leave 10 minutes so the juices run and mix with the oil.</li></ol>
+  <div class="sgrid"><div><b>65</b><span>kcal</span></div><div><b>1 g</b><span>Protein</span></div><div><b>3.4 g</b><span>Net carbs</span></div><div><b>1.6 g</b><span>Fibre</span></div><div><b>4.6 g</b><span>Fat</span></div><div class="na"><b>7 mg</b><span>Sodium</span></div><div><b>320 mg</b><span>Potassium</span></div><div><b>30 mg</b><span>Phosphorus</span></div></div>
+  <p class="suses"><b>Portions:</b> 1 tsp olive oil, about one large tomato</p>
+  <p class="snote">Eight cherry tomatoes is about one large tomato, so skip tomato elsewhere that day.</p>
+</article><article class="snack" id="s11">
+  <div class="meta">Everyday · 5 min (broth made ahead)</div>
+  <h4>Warm Bone Broth, Homemade</h4>
+  <h5>Ingredients</h5><ul class="ing sm"><li>1 cup homemade unsalted chicken broth</li><li>squeeze of lemon</li><li>black pepper</li><li>To make the broth: 1 kg chicken bones or wings, 1 onion, 2 celery stalks, 1 bay leaf, peppercorns, 3 litres water, no salt</li></ul>
+  <h5>Preparation</h5><ol class="steps sm"><li>To make the broth: simmer the bones, onion, celery, bay leaf and peppercorns in the water, uncovered, for 3 hours. Strain, cool and refrigerate up to 4 days or freeze in cups.</li><li>To serve, warm one cup until steaming.</li><li>Add lemon and black pepper.</li></ol>
+  <div class="sgrid"><div><b>30</b><span>kcal</span></div><div><b>5 g</b><span>Protein</span></div><div><b>1 g</b><span>Net carbs</span></div><div><b>0 g</b><span>Fibre</span></div><div><b>1 g</b><span>Fat</span></div><div class="na"><b>80 mg</b><span>Sodium</span></div><div><b>200 mg</b><span>Potassium</span></div><div><b>70 mg</b><span>Phosphorus</span></div></div>
+  <p class="suses"><b>Portions:</b> No added fat or salt</p>
+  <p class="snote">Homemade and unsalted only. A cup of store-bought broth can carry 700–900 mg of sodium, close to half the day's limit.</p>
+</article><article class="snack" id="s12">
+  <div class="meta">Armenian · 5 min + 20 min resting</div>
+  <h4>Quick Pickled Cucumber</h4>
+  <h5>Ingredients</h5><ul class="ing sm"><li>1/2 cucumber, thinly sliced</li><li>3 tbsp unseasoned rice vinegar</li><li>1 tbsp water</li><li>1 tsp chopped dill</li><li>pinch of monk fruit sweetener</li><li>a few black peppercorns</li></ul>
+  <h5>Preparation</h5><ol class="steps sm"><li>Put the cucumber in a small jar or bowl.</li><li>Stir the vinegar, water and sweetener together and pour over.</li><li>Add the dill and peppercorns and leave 20 minutes. Keeps 3 days in the fridge.</li></ol>
+  <div class="sgrid"><div><b>15</b><span>kcal</span></div><div><b>0.5 g</b><span>Protein</span></div><div><b>2.3 g</b><span>Net carbs</span></div><div><b>0.7 g</b><span>Fibre</span></div><div><b>0 g</b><span>Fat</span></div><div class="na"><b>5 mg</b><span>Sodium</span></div><div><b>200 mg</b><span>Potassium</span></div><div><b>30 mg</b><span>Phosphorus</span></div></div>
+  <p class="suses"><b>Portions:</b> Nothing to count</p>
+  <p class="snote">Use unseasoned rice vinegar. Seasoned rice vinegar contains salt and sugar. Shop-bought pickles are among the saltiest foods in the store.</p>
+</article><article class="snack" id="s13">
+  <div class="meta">Everyday · 5 min</div>
+  <h4>Endive Leaves with Herbed Cream Cheese</h4>
+  <h5>Ingredients</h5><ul class="ing sm"><li>6 small endive leaves</li><li>2 tbsp cream cheese</li><li>1 tsp chopped chives</li><li>1 tsp chopped dill</li><li>black pepper</li></ul>
+  <h5>Preparation</h5><ol class="steps sm"><li>Stir the herbs and pepper into the cream cheese.</li><li>Spoon a little into the base of each endive leaf.</li></ol>
+  <div class="sgrid"><div><b>110</b><span>kcal</span></div><div><b>2 g</b><span>Protein</span></div><div><b>1.5 g</b><span>Net carbs</span></div><div><b>1.5 g</b><span>Fibre</span></div><div><b>10 g</b><span>Fat</span></div><div class="na"><b>95 mg</b><span>Sodium</span></div><div><b>180 mg</b><span>Potassium</span></div><div><b>45 mg</b><span>Phosphorus</span></div></div>
+  <p class="suses"><b>Portions:</b> 2 tbsp cream cheese</p>
+  <p class="snote">Endive's bitterness balances the richness. Use the smallest inner leaves.</p>
+</article><article class="snack" id="s14">
+  <div class="meta">Levantine · 30 min</div>
+  <h4>Roasted Cauliflower with Cumin</h4>
+  <h5>Ingredients</h5><ul class="ing sm"><li>1 1/2 cups cauliflower florets</li><li>1 tsp olive oil</li><li>1/2 tsp ground cumin</li><li>pinch of chili flakes</li><li>squeeze of lemon</li></ul>
+  <h5>Preparation</h5><ol class="steps sm"><li>Heat the oven to 220°C / 425°F.</li><li>Toss the cauliflower with the oil, cumin and chili and spread on a tray.</li><li>Roast 25 minutes, turning once, until the edges blacken. Finish with lemon. Good hot or cold.</li></ol>
+  <div class="sgrid"><div><b>80</b><span>kcal</span></div><div><b>3 g</b><span>Protein</span></div><div><b>5 g</b><span>Net carbs</span></div><div><b>3 g</b><span>Fibre</span></div><div><b>5 g</b><span>Fat</span></div><div class="na"><b>45 mg</b><span>Sodium</span></div><div><b>450 mg</b><span>Potassium</span></div><div><b>70 mg</b><span>Phosphorus</span></div></div>
+  <p class="suses"><b>Portions:</b> 1 tsp olive oil</p>
+  <p class="snote">Roast a full tray at the start of the week. The charred bits are what make it worth eating cold.</p>
+</article><article class="snack" id="s15">
+  <div class="meta">Levantine · 2 min</div>
+  <h4>Berries with a Spoon of Labneh</h4>
+  <h5>Ingredients</h5><ul class="ing sm"><li>1 cup berries (strawberries, blueberries, raspberries or blackberries)</li><li>2 tbsp labneh</li><li>a little grated lemon zest</li></ul>
+  <h5>Preparation</h5><ol class="steps sm"><li>Rinse the berries and put them in a bowl.</li><li>Add the labneh on the side and grate a little lemon zest over.</li></ol>
+  <div class="sgrid"><div><b>100</b><span>kcal</span></div><div><b>3 g</b><span>Protein</span></div><div><b>11 g</b><span>Net carbs</span></div><div><b>4 g</b><span>Fibre</span></div><div><b>3 g</b><span>Fat</span></div><div class="na"><b>35 mg</b><span>Sodium</span></div><div><b>230 mg</b><span>Potassium</span></div><div><b>60 mg</b><span>Phosphorus</span></div></div>
+  <p class="suses"><b>Portions:</b> 1 cup berries, 2 tbsp labneh</p>
+  <p class="snote">Strawberries are the lowest in sugar of the four common berries. Low-carb plans often limit berries to a cup a few times a week.</p>
+</article><article class="snack" id="s16">
+  <div class="meta">Levantine · 12 min</div>
+  <h4>Low-Carb Tortilla Crisps with Za'atar</h4>
+  <h5>Ingredients</h5><ul class="ing sm"><li>1 Mr. Tortilla (or similar low-carb tortilla)</li><li>1/2 tsp olive oil</li><li>1/2 tsp za'atar</li></ul>
+  <h5>Preparation</h5><ol class="steps sm"><li>Heat the oven to 180°C / 350°F.</li><li>Brush the tortilla lightly with oil, dust with za'atar and cut into 8 wedges.</li><li>Bake 8 minutes until crisp. Watch the last minute; they burn quickly.</li></ol>
+  <div class="sgrid"><div><b>70</b><span>kcal</span></div><div><b>5 g</b><span>Protein</span></div><div><b>1 g</b><span>Net carbs</span></div><div><b>9 g</b><span>Fibre</span></div><div><b>3.5 g</b><span>Fat</span></div><div class="na"><b>200 mg</b><span>Sodium</span></div><div><b>40 mg</b><span>Potassium</span></div><div><b>60 mg</b><span>Phosphorus</span></div></div>
+  <p class="suses"><b>Portions:</b> 1 low-carb tortilla, 1/2 tsp olive oil</p>
+  <p class="snote">The saltiest item in this list. Check the tortilla label; sodium varies a lot by brand.</p>
+</article><article class="snack" id="s17">
+  <div class="meta">Everyday · 5 min</div>
+  <h4>Spiced Pumpkin Seeds</h4>
+  <h5>Ingredients</h5><ul class="ing sm"><li>1 tbsp unsalted pumpkin seeds</li><li>pinch of smoked paprika</li><li>pinch of ground cumin</li></ul>
+  <h5>Preparation</h5><ol class="steps sm"><li>Toast the seeds in a dry pan over medium heat, shaking, until they puff and pop, about 3 minutes.</li><li>Take off the heat and toss with the spices while hot.</li></ol>
+  <div class="sgrid"><div><b>50</b><span>kcal</span></div><div><b>3 g</b><span>Protein</span></div><div><b>0.4 g</b><span>Net carbs</span></div><div><b>0.6 g</b><span>Fibre</span></div><div><b>4.4 g</b><span>Fat</span></div><div class="na"><b>2 mg</b><span>Sodium</span></div><div><b>85 mg</b><span>Potassium</span></div><div><b>115 mg</b><span>Phosphorus</span></div></div>
+  <p class="suses"><b>Portions:</b> 1 tbsp seeds</p>
+  <p class="snote">Unsalted only; salted seeds carry around 200 mg in a tablespoon. Seeds are naturally high in phosphorus: fine for most people at stage 3, but keep to one tablespoon, and skip them if you have been told to limit phosphorus.</p>
+</article><article class="snack" id="s18">
+  <div class="meta">Everyday · 2 min + 1 hour resting</div>
+  <h4>Cucumber and Mint Water</h4>
+  <h5>Ingredients</h5><ul class="ing sm"><li>1/2 cucumber, sliced into ribbons</li><li>a small handful of mint</li><li>1 litre cold water</li></ul>
+  <h5>Preparation</h5><ol class="steps sm"><li>Put the cucumber and mint in a jug.</li><li>Fill with cold water and leave in the fridge for an hour.</li><li>Top up with more water through the day.</li></ol>
+  <div class="sgrid"><div><b>5</b><span>kcal</span></div><div><b>0 g</b><span>Protein</span></div><div><b>1 g</b><span>Net carbs</span></div><div><b>0 g</b><span>Fibre</span></div><div><b>0 g</b><span>Fat</span></div><div class="na"><b>5 mg</b><span>Sodium</span></div><div><b>40 mg</b><span>Potassium</span></div><div><b>5 mg</b><span>Phosphorus</span></div></div>
+  <p class="suses"><b>Portions:</b> Nothing to count</p>
+  <p class="snote">Not really a snack, but drinking enough helps the kidneys, and plain water gets dull by the afternoon. If you have been told to limit fluids, follow that instead.</p>
+</article><article class="snack" id="s19">
+  <div class="meta">Armenian · 5 min</div>
+  <h4>Mini Peppers Stuffed with Labneh and Walnut</h4>
+  <h5>Ingredients</h5><ul class="ing sm"><li>4 mini sweet peppers</li><li>3 tbsp labneh</li><li>2 walnut halves, crushed</li><li>pinch of dried mint</li><li>black pepper</li></ul>
+  <h5>Preparation</h5><ol class="steps sm"><li>Halve the peppers lengthways and remove the seeds.</li><li>Fill each half with labneh.</li><li>Top with the crushed walnut, dried mint and pepper.</li></ol>
+  <div class="sgrid"><div><b>110</b><span>kcal</span></div><div><b>4 g</b><span>Protein</span></div><div><b>6 g</b><span>Net carbs</span></div><div><b>2 g</b><span>Fibre</span></div><div><b>7 g</b><span>Fat</span></div><div class="na"><b>50 mg</b><span>Sodium</span></div><div><b>260 mg</b><span>Potassium</span></div><div><b>85 mg</b><span>Phosphorus</span></div></div>
+  <p class="suses"><b>Portions:</b> 3 tbsp labneh, 2 walnut halves</p>
+  <p class="snote">Travels well in a container and keeps 2 days in the fridge.</p>
+</article><article class="snack" id="s20">
+  <div class="meta">Everyday · 2 min</div>
+  <h4>Coffee with Cream</h4>
+  <h5>Ingredients</h5><ul class="ing sm"><li>1 cup black coffee</li><li>1–2 tbsp 5% or 10% cream</li></ul>
+  <h5>Preparation</h5><ol class="steps sm"><li>Brew the coffee as usual.</li><li>Add the cream. No sugar; monk fruit if needed.</li></ol>
+  <div class="sgrid"><div><b>30</b><span>kcal</span></div><div><b>0.6 g</b><span>Protein</span></div><div><b>1 g</b><span>Net carbs</span></div><div><b>0 g</b><span>Fibre</span></div><div><b>3 g</b><span>Fat</span></div><div class="na"><b>15 mg</b><span>Sodium</span></div><div><b>150 mg</b><span>Potassium</span></div><div><b>25 mg</b><span>Phosphorus</span></div></div>
+  <p class="suses"><b>Portions:</b> 1–2 tbsp cream</p>
+  <p class="snote">Useful for bridging a gap between meals if you eat within a time window. Counts toward daily fluid.</p>
+</article></div>
+</div></section>
+
+<footer><div class="wrap">Photographs are AI-generated illustrations of each dish. Nutrition values are estimates from standard food composition data. Not medical or dietetic advice: check with your nephrologist, family doctor or a renal dietitian before changing what you eat.</div></footer>
+
+<script>
+const D = {"recipes":[{"id":"b01","meal":"Breakfast","title":"Shakshuka with Peppers and Cumin","n":{"kcal":320,"protein":15,"carbs":22,"sodium":440,"potassium":820,"phosphorus":250,"fibre":5,"fat":19,"satfat":4.5}},{"id":"b02","meal":"Breakfast","title":"Za'atar Labneh Bowl","n":{"kcal":240,"protein":8,"carbs":13,"sodium":190,"potassium":540,"phosphorus":180,"fibre":2,"fat":15,"satfat":5.3}},{"id":"b03","meal":"Breakfast","title":"Spinach and Mushroom Omelette","n":{"kcal":310,"protein":17,"carbs":9,"sodium":310,"potassium":760,"phosphorus":280,"fibre":3,"fat":19,"satfat":4.5}},{"id":"b04","meal":"Breakfast","title":"Armenian Herb Omelette","n":{"kcal":290,"protein":16,"carbs":10,"sodium":300,"potassium":700,"phosphorus":270,"fibre":3.5,"fat":20,"satfat":5.1}},{"id":"b05","meal":"Breakfast","title":"Queijo Fresco with Tomato and Oregano","n":{"kcal":270,"protein":12,"carbs":15,"sodium":160,"potassium":580,"phosphorus":220,"fibre":3,"fat":17,"satfat":6.3}},{"id":"b06","meal":"Breakfast","title":"Menemen","n":{"kcal":300,"protein":15,"carbs":14,"sodium":330,"potassium":790,"phosphorus":250,"fibre":4,"fat":19,"satfat":4.5}},{"id":"b07","meal":"Breakfast","title":"Cauliflower Hash with Fried Eggs","n":{"kcal":330,"protein":17,"carbs":19,"sodium":330,"potassium":880,"phosphorus":290,"fibre":7,"fat":19,"satfat":4.5}},{"id":"b08","meal":"Breakfast","title":"Labneh and Berry Bowl with Chia","n":{"kcal":250,"protein":9,"carbs":24,"sodium":90,"potassium":450,"phosphorus":210,"fibre":9,"fat":9,"satfat":4.3}},{"id":"b09","meal":"Breakfast","title":"Baked Eggs in Zucchini Boats","n":{"kcal":290,"protein":16,"carbs":13,"sodium":300,"potassium":820,"phosphorus":280,"fibre":3.5,"fat":19,"satfat":4.5}},{"id":"b10","meal":"Breakfast","title":"Smoked Salmon and Cucumber Plate","n":{"kcal":240,"protein":17,"carbs":9,"sodium":790,"potassium":430,"phosphorus":230,"fibre":1,"fat":13,"satfat":6.3}},{"id":"l01","meal":"Lunch","title":"Chicken Shish Taouk Salad Bowl","n":{"kcal":360,"protein":30,"carbs":21,"sodium":310,"potassium":920,"phosphorus":330,"fibre":5.6,"fat":14,"satfat":2.9}},{"id":"l02","meal":"Lunch","title":"Tuna Salad in Cabbage Cups","n":{"kcal":380,"protein":27,"carbs":16,"sodium":390,"potassium":520,"phosphorus":290,"fibre":3,"fat":23,"satfat":3.7}},{"id":"l03","meal":"Lunch","title":"Armenian Lentil and Herb Soup","n":{"kcal":290,"protein":16,"carbs":38,"sodium":330,"potassium":760,"phosphorus":260,"fibre":8,"fat":7.5,"satfat":1.1}},{"id":"l04","meal":"Lunch","title":"Green Caldo with Chicken","n":{"kcal":300,"protein":24,"carbs":19,"sodium":350,"potassium":1020,"phosphorus":310,"fibre":6,"fat":15,"satfat":3.2}},{"id":"l05","meal":"Lunch","title":"Fattoush with Grilled Chicken","n":{"kcal":370,"protein":30,"carbs":22,"sodium":290,"potassium":940,"phosphorus":320,"fibre":6.5,"fat":13,"satfat":2.3}},{"id":"l06","meal":"Lunch","title":"Egg Salad Lettuce Wraps with Dill","n":{"kcal":370,"protein":14,"carbs":11,"sodium":330,"potassium":440,"phosphorus":250,"fibre":2.3,"fat":32,"satfat":6.6}},{"id":"l07","meal":"Lunch","title":"Turkey-Stuffed Peppers with Cauliflower Rice","n":{"kcal":340,"protein":28,"carbs":30,"sodium":310,"potassium":1080,"phosphorus":330,"fibre":9,"fat":16,"satfat":3.8}},{"id":"l08","meal":"Lunch","title":"Grilled Zucchini with Queijo Fresco","n":{"kcal":320,"protein":15,"carbs":18,"sodium":180,"potassium":1150,"phosphorus":290,"fibre":5,"fat":24,"satfat":6.8}},{"id":"l09","meal":"Lunch","title":"Shirataki Chicken Alfredo with Broccoli","n":{"kcal":430,"protein":32,"carbs":19,"sodium":400,"potassium":680,"phosphorus":380,"fibre":8,"fat":25,"satfat":14.8}},{"id":"l10","meal":"Lunch","title":"Cauliflower Tabbouleh with Chicken","n":{"kcal":350,"protein":31,"carbs":27,"sodium":300,"potassium":1100,"phosphorus":340,"fibre":9,"fat":13,"satfat":2.3}},{"id":"d01","meal":"Dinner","title":"Baked Salmon with Lemon, Dill and Asparagus","n":{"kcal":370,"protein":27,"carbs":12,"sodium":240,"potassium":1040,"phosphorus":400,"fibre":4,"fat":22,"satfat":4.3}},{"id":"d02","meal":"Dinner","title":"Portuguese Grilled White Fish with Peppers","n":{"kcal":380,"protein":34,"carbs":21,"sodium":270,"potassium":1180,"phosphorus":400,"fibre":5.5,"fat":15.5,"satfat":2.3}},{"id":"d03","meal":"Dinner","title":"Chicken Kebab with Toum and Grilled Vegetables","n":{"kcal":410,"protein":31,"carbs":22,"sodium":330,"potassium":1020,"phosphorus":350,"fibre":5.3,"fat":18,"satfat":3.3}},{"id":"d04","meal":"Dinner","title":"Armenian Turkey Patties with Cucumber Yogurt","n":{"kcal":330,"protein":29,"carbs":10,"sodium":310,"potassium":700,"phosphorus":330,"fibre":3,"fat":13.5,"satfat":3.5}},{"id":"d05","meal":"Dinner","title":"Ginger Tofu and Vegetable Stir-Fry","n":{"kcal":340,"protein":20,"carbs":31,"sodium":310,"potassium":1050,"phosphorus":300,"fibre":9.5,"fat":19,"satfat":2.8}},{"id":"d06","meal":"Dinner","title":"Baked Cod with Tomato, Olives and Oregano","n":{"kcal":350,"protein":35,"carbs":21,"sodium":380,"potassium":1150,"phosphorus":410,"fibre":5,"fat":13,"satfat":1.9}},{"id":"d07","meal":"Dinner","title":"Cauliflower Pilaf with Chicken and Herbs","n":{"kcal":370,"protein":27,"carbs":20,"sodium":310,"potassium":1090,"phosphorus":350,"fibre":5.6,"fat":18.4,"satfat":3.5}},{"id":"d08","meal":"Dinner","title":"Stuffed Zucchini, Dolma-Style","n":{"kcal":350,"protein":28,"carbs":25,"sodium":320,"potassium":1140,"phosphorus":340,"fibre":7.3,"fat":16,"satfat":3.8}},{"id":"d09","meal":"Dinner","title":"Mushroom and Thyme Chicken with Cauliflower Mash","n":{"kcal":460,"protein":31,"carbs":24,"sodium":330,"potassium":1200,"phosphorus":390,"fibre":7,"fat":27,"satfat":13.6}},{"id":"d10","meal":"Dinner","title":"Baked Eggplant with Tomato and Turkey","n":{"kcal":380,"protein":28,"carbs":31,"sodium":390,"potassium":1240,"phosphorus":360,"fibre":11,"fat":16.5,"satfat":4.2}}],"snacks":[{"id":"s01","title":"Cucumber Coins with Labneh and Za'atar","n":{"kcal":70,"protein":3,"carbs":5,"fibre":1,"fat":4,"sodium":60,"potassium":230,"phosphorus":70}},{"id":"s02","title":"Ten Almonds and a Few Berries","n":{"kcal":95,"protein":3,"carbs":8,"fibre":3,"fat":6,"sodium":1,"potassium":220,"phosphorus":70}},{"id":"s03","title":"Celery Sticks with Garlic Toum","n":{"kcal":50,"protein":0.5,"carbs":3,"fibre":1.3,"fat":4.5,"sodium":95,"potassium":210,"phosphorus":20}},{"id":"s04","title":"Hard-Boiled Egg with Sumac","n":{"kcal":75,"protein":6,"carbs":0.6,"fibre":0,"fat":5,"sodium":70,"potassium":70,"phosphorus":95}},{"id":"s05","title":"Queijo Fresco with Tomato and Oregano","n":{"kcal":95,"protein":4,"carbs":3,"fibre":0.7,"fat":8,"sodium":35,"potassium":200,"phosphorus":70}},{"id":"s06","title":"Radishes with Butter and Black Pepper","n":{"kcal":45,"protein":0.5,"carbs":2,"fibre":0.8,"fat":4,"sodium":28,"potassium":170,"phosphorus":15}},{"id":"s07","title":"Chia Pudding with Almond Milk","n":{"kcal":70,"protein":2.5,"carbs":5,"fibre":4,"fat":5,"sodium":60,"potassium":100,"phosphorus":105}},{"id":"s08","title":"Grilled Zucchini Ribbons with Lemon","n":{"kcal":75,"protein":2,"carbs":6,"fibre":2,"fat":5,"sodium":15,"potassium":520,"phosphorus":70}},{"id":"s09","title":"Yogurt with Cinnamon and Walnut","n":{"kcal":75,"protein":3,"carbs":3,"fibre":0.5,"fat":5.5,"sodium":25,"potassium":120,"phosphorus":75}},{"id":"s10","title":"Cherry Tomatoes with Olive Oil and Basil","n":{"kcal":65,"protein":1,"carbs":5,"fibre":1.6,"fat":4.6,"sodium":7,"potassium":320,"phosphorus":30}},{"id":"s11","title":"Warm Bone Broth, Homemade","n":{"kcal":30,"protein":5,"carbs":1,"fibre":0,"fat":1,"sodium":80,"potassium":200,"phosphorus":70}},{"id":"s12","title":"Quick Pickled Cucumber","n":{"kcal":15,"protein":0.5,"carbs":3,"fibre":0.7,"fat":0,"sodium":5,"potassium":200,"phosphorus":30}},{"id":"s13","title":"Endive Leaves with Herbed Cream Cheese","n":{"kcal":110,"protein":2,"carbs":3,"fibre":1.5,"fat":10,"sodium":95,"potassium":180,"phosphorus":45}},{"id":"s14","title":"Roasted Cauliflower with Cumin","n":{"kcal":80,"protein":3,"carbs":8,"fibre":3,"fat":5,"sodium":45,"potassium":450,"phosphorus":70}},{"id":"s15","title":"Berries with a Spoon of Labneh","n":{"kcal":100,"protein":3,"carbs":15,"fibre":4,"fat":3,"sodium":35,"potassium":230,"phosphorus":60}},{"id":"s16","title":"Low-Carb Tortilla Crisps with Za'atar","n":{"kcal":70,"protein":5,"carbs":10,"fibre":9,"fat":3.5,"sodium":200,"potassium":40,"phosphorus":60}},{"id":"s17","title":"Spiced Pumpkin Seeds","n":{"kcal":50,"protein":3,"carbs":1,"fibre":0.6,"fat":4.4,"sodium":2,"potassium":85,"phosphorus":115}},{"id":"s18","title":"Cucumber and Mint Water","n":{"kcal":5,"protein":0,"carbs":1,"fibre":0,"fat":0,"sodium":5,"potassium":40,"phosphorus":5}},{"id":"s19","title":"Mini Peppers Stuffed with Labneh and Walnut","n":{"kcal":110,"protein":4,"carbs":8,"fibre":2,"fat":7,"sodium":50,"potassium":260,"phosphorus":85}},{"id":"s20","title":"Coffee with Cream","n":{"kcal":30,"protein":0.6,"carbs":1,"fibre":0,"fat":3,"sodium":15,"potassium":150,"phosphorus":25}}]};
+const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
+const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const state = { meal:'', cuisine:'', tag:'', q:'', day:{ Breakfast:'b03', Lunch:'l01', Dinner:'d01', Snack1:'s08', Snack2:'s02' } };
+const net = n => Math.max(0, n.carbs - n.fibre);
+
+function filter(){
+  let shown = 0;
+  $$('.rec').forEach(a => {
+    const ok = (!state.meal || a.dataset.meal === state.meal) && (!state.cuisine || a.dataset.cuisine === state.cuisine)
+      && (!state.tag || a.dataset.tags.split(' ').includes(state.tag)) && (!state.q || a.dataset.text.includes(state.q.toLowerCase()) );
+    a.classList.toggle('hidden', !ok);
+    $('.ix[data-id="'+a.id+'"]').classList.toggle('hidden', !ok);
+    if(ok) shown++;
+  });
+  $$('.mealsec').forEach(s => s.classList.toggle('hidden', !s.querySelector('.rec:not(.hidden)')));
+  $('#count').textContent = shown + (shown === 1 ? ' recipe' : ' recipes') + (shown < 30 ? ' match' : '');
+}
+function wireChips(id, key){
+  const el = $('#'+id);
+  el.addEventListener('click', e => {
+    const b = e.target.closest('.chip'); if(!b) return;
+    state[key] = b.dataset.v;
+    $$('#'+id+' .chip').forEach(c => c.setAttribute('aria-pressed', String(c === b)));
+    filter();
+  });
+}
+function planner(){
+  const slots = [['Breakfast','Breakfast'],['Lunch','Lunch'],['Dinner','Dinner'],['Snack1','Snack'],['Snack2','Second snack']];
+  $('#slots').innerHTML = slots.map(([k,lab]) => {
+    const opts = k.startsWith('Snack') ? D.snacks : D.recipes.filter(r => r.meal === k);
+    return '<div class="slot"><label for="sel-'+k+'">'+lab+'</label><select id="sel-'+k+'" data-k="'+k+'"><option value="">None</option>'+
+      opts.map(o => '<option value="'+o.id+'"'+(state.day[k]===o.id?' selected':'')+'>'+esc(o.title)+'</option>').join('')+'</select></div>';
+  }).join('');
+  $('#slots').addEventListener('change', e => { state.day[e.target.dataset.k] = e.target.value; totals(); save(); });
+  totals();
+}
+function totals(){
+  const t = { sodium:0, protein:0, net:0, fibre:0, potassium:0 };
+  Object.values(state.day).forEach(id => {
+    if(!id) return;
+    const x = D.recipes.find(r => r.id === id) || D.snacks.find(s => s.id === id); if(!x) return;
+    t.sodium += x.n.sodium; t.protein += x.n.protein; t.net += net(x.n); t.fibre += x.n.fibre; t.potassium += x.n.potassium;
+  });
+  const rows = [
+    ['Sodium', t.sodium, 'mg', 2000, 'limit 2,000 mg', true],
+    ['Protein', t.protein, 'g', 70, 'ask your team for yours', false],
+    ['Net carbs', t.net, 'g', 80, 'low-carb plan', false],
+    ['Fibre', t.fibre, 'g', 25, 'aim for 25 g+', false],
+    ['Potassium', t.potassium, 'mg', 3500, 'not restricted here', false]
+  ];
+  $('#totals').innerHTML = rows.map(([lab,val,unit,goal,sub,cap]) =>
+    '<div class="tot'+(cap && val > goal ? ' over':'')+'"><div class="lab">'+lab+'</div><div class="val">'+Math.round(val).toLocaleString()+' '+unit+'</div>'+
+    '<div class="goal">'+sub+'</div><div class="bar"><i style="width:'+Math.min(100, Math.round(val/goal*100))+'%"></i></div></div>').join('');
+}
+function save(){ try{ localStorage.setItem('qk-day', JSON.stringify(state.day)); }catch(e){} }
+function load(){ try{ const v = localStorage.getItem('qk-day'); if(v) Object.assign(state.day, JSON.parse(v)); }catch(e){} }
+function start(saved){
+  if(saved && saved.day) Object.assign(state.day, saved.day); else load();
+  wireChips('f-meal','meal'); wireChips('f-cuisine','cuisine'); wireChips('f-tag','tag');
+  $('#search').addEventListener('input', e => { state.q = e.target.value.trim(); filter(); });
+  planner();
+  window.claude?.hot?.snapshot(() => ({ day: state.day }));
+}
+window.claude?.hot?.ready ? window.claude.hot.ready(start) : start(window.claude?.hot?.data ?? {});
+</script>
+</body>
+</html>
